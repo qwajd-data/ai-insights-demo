@@ -1,0 +1,301 @@
+response_id,date,location,rating,visit_type,comment
+PS-0001,2026-06-01,Pearland,4,Sick visit,Virtual visit was easy to set up and started right on time. My kids actually like coming to this pediatric office. The pediatric team is wonderful with them.
+PS-0002,2026-06-03,Spring,1,Primary care,"I was told someone would call with a follow-up on my referral and I never heard back. I understand clinics run behind, but waiting 45 minutes every visit is too much."
+PS-0003,2026-06-03,Pearland,2,Primary care,"The doctor, Dr. Hernandez, explained my treatment plan clearly and I feel confident about it. Nobody answers the phone. I called 5 times before giving up and driving over."
+PS-0004,2026-06-03,Sugar Land,2,Annual physical,My appointment was at 10:30 but the wait was almost an hour before I was seen. The portal keeps logging me out and I could not download my results.
+PS-0005,2026-06-05,Sugar Land,5,Annual physical,"My doctor, Dr. Brooks, followed up personally about my asthma which I really appreciated."
+PS-0006,2026-06-05,Sugar Land,5,Pediatrics,"The nursing staff took their time and explained everything about my diabetes. My doctor, Dr. Sullivan, really listened and answered all my questions about my diabetes."
+PS-0007,2026-06-06,The Heights,4,Follow-up,"Such a kind and helpful staff. They went out of their way to fit me in. My doctor, Dr. Hernandez, really listened and answered all my questions about my blood pressure."
+PS-0008,2026-06-06,Spring,1,Follow-up,I was told someone would call with a follow-up on my referral and I never heard back.
+PS-0009,2026-06-06,Katy,4,Sick visit,The nursing staff took their time and explained everything about my allergies.
+PS-0010,2026-06-07,Pearland,2,Sick visit,Nobody answers the phone. I called 4 times before giving up and driving over. Please fix this.
+PS-0011,2026-06-07,Katy,1,Follow-up,Nobody answers the phone. I called 3 times before giving up and driving over. I was given the wrong dose on my prescription and felt dizzy for hours. The pharmacy caught the error.
+PS-0012,2026-06-08,Spring,5,Pediatrics,"The patient portal makes it easy to see lab results and message my doctor. My doctor, Dr. Nguyen, really listened and answered all my questions about my blood pressure."
+PS-0013,2026-06-09,The Heights,5,Pediatrics,Marisol on the front desk staff was warm and remembered my name.
+PS-0014,2026-06-09,Sugar Land,4,Annual physical,Such a kind and helpful staff. They went out of their way to fit me in.
+PS-0015,2026-06-10,Pearland,4,Follow-up,"My doctor, Dr. Sullivan, really listened and answered all my questions about my back pain. The phone tree is frustrating and I was transferred and dropped twice."
+PS-0016,2026-06-10,Spring,4,Pediatrics,The staff made me feel welcome and never rushed me.
+PS-0017,2026-06-11,Sugar Land,4,Pediatrics,"Best doctor I have had in years. Thorough, caring and never made me feel rushed. The portal keeps logging me out and I could not download my results. Would definitely recommend."
+PS-0018,2026-06-13,Katy,5,Follow-up,Dre on the front desk staff was warm and remembered my name.
+PS-0019,2026-06-14,Sugar Land,5,Follow-up,Such a kind and helpful staff. They went out of their way to fit me in.
+PS-0020,2026-06-15,Katy,2,Pediatrics,"Still waiting for my lab results. It has been 10 days and no one has called with a follow-up. The staff, from the front desk to the nurses, were friendly, patient and professional."
+PS-0021,2026-06-16,Pearland,1,Primary care,Nobody answers the phone. I called 5 times before giving up and driving over. A staff member made a rude comment about my accent and I am considering filing a formal complaint.
+PS-0022,2026-06-16,Spring,5,Annual physical,"The staff, from the front desk to the nurses, were friendly, patient and professional. My doctor, Dr. Kim, really listened and answered all my questions about my migraines."
+PS-0023,2026-06-18,Spring,3,Follow-up,"Virtual visit was easy to set up and started right on time. My doctor, Dr. Patel, followed up personally about my diabetes which I really appreciated."
+PS-0024,2026-06-18,Pearland,5,Pediatrics,"My doctor, Dr. Okafor, followed up personally about my diabetes which I really appreciated. Thank you!"
+PS-0025,2026-06-19,Sugar Land,1,Primary care,Still waiting for my lab results. It has been 8 days and no one has called with a follow-up.
+PS-0026,2026-06-22,Katy,5,Primary care,The office exam rooms were spotless and comfortable. Virtual visit was easy to set up and started right on time.
+PS-0027,2026-06-22,The Heights,3,Sick visit,"The doctor, Dr. Alvarez, explained my treatment plan clearly and I feel confident about it. I understand clinics run behind, but waiting 60 minutes every visit is too much."
+PS-0028,2026-06-23,Spring,5,Follow-up,"The doctor, Dr. Alvarez, explained my treatment plan clearly and I feel confident about it. I will be back."
+PS-0029,2026-06-23,The Heights,4,Annual physical,"The doctor, Dr. Nguyen, explained my treatment plan clearly and I feel confident about it."
+PS-0030,2026-06-24,The Heights,3,Sick visit,Still waiting for my lab results. It has been 14 days and no one has called with a follow-up.
+PS-0031,2026-06-26,Katy,4,Annual physical,The staff made me feel welcome and never rushed me.
+PS-0032,2026-06-27,Spring,3,Primary care,I love the patient portal for requesting refills online. Quick and painless. I will be back.
+PS-0033,2026-06-28,Katy,4,Pediatrics,"Online check-in through the portal saved me time, though it is a little clunky."
+PS-0034,2026-06-28,Katy,2,Primary care,My kids actually like coming to this pediatric office. The pediatric team is wonderful with them. The waiting room was packed and I sat for 35 minutes even though I had a scheduled slot.
+PS-0035,2026-07-01,The Heights,5,Follow-up,"My doctor, Dr. Kim, followed up personally about my blood pressure which I really appreciated."
+PS-0036,2026-07-01,Sugar Land,4,Follow-up,My telehealth visit was convenient and the video quality was great.
+PS-0037,2026-07-01,Sugar Land,1,Annual physical,I had a long wait: 55 minutes past my appointment time before anyone called me back. Disappointed overall.
+PS-0038,2026-07-01,Sugar Land,3,Follow-up,The waiting room was packed and I sat for 25 minutes even though I had a scheduled slot. The nursing staff took their time and explained everything about my migraines. Thank you!
+PS-0039,2026-07-02,Spring,3,Follow-up,The office building is a bit hard to navigate but the signage helped once I found the entrance. I will be back.
+PS-0040,2026-07-02,Sugar Land,4,Pediatrics,"Best doctor I have had in years. Thorough, caring and never made me feel rushed."
+PS-0041,2026-07-02,Pearland,3,Sick visit,"My doctor, Dr. Okafor, followed up personally about my back pain which I really appreciated."
+PS-0042,2026-07-02,Spring,2,Follow-up,The office exam rooms were spotless and comfortable.
+PS-0043,2026-07-02,Sugar Land,5,Sick visit,Telehealth saved me a trip across town and the doctor still covered everything.
+PS-0044,2026-07-03,Katy,2,Pediatrics,"Follow-up after my visit was poor. I had to chase down my test results myself. I understand clinics run behind, but waiting 50 minutes every visit is too much."
+PS-0045,2026-07-03,Katy,4,Primary care,"The doctor, Dr. Brooks, explained my treatment plan clearly and I feel confident about it."
+PS-0046,2026-07-05,The Heights,4,Annual physical,Telehealth saved me a trip across town and the doctor still covered everything. I love the patient portal for requesting refills online. Quick and painless. Thank you!
+PS-0047,2026-07-05,Sugar Land,3,Annual physical,The office exam rooms were spotless and comfortable.
+PS-0048,2026-07-05,Sugar Land,3,Annual physical,"Best doctor I have had in years. Thorough, caring and never made me feel rushed. The waiting room was packed and I sat for 50 minutes even though I had a scheduled slot."
+PS-0049,2026-07-05,Sugar Land,5,Primary care,"Parking lot is always full and the restrooms could use attention. The doctor, Dr. Brooks, explained my treatment plan clearly and I feel confident about it. I will be back."
+PS-0050,2026-07-05,Sugar Land,4,Sick visit,The staff made me feel welcome and never rushed me.
+PS-0051,2026-07-06,Sugar Land,2,Follow-up,I was told someone would call with a follow-up on my referral and I never heard back.
+PS-0052,2026-07-07,Pearland,5,Annual physical,Such a kind and helpful staff. They went out of their way to fit me in.
+PS-0053,2026-07-07,Sugar Land,2,Annual physical,Long wait times again. The front desk could not tell me how much longer the wait would be.
+PS-0054,2026-07-08,Pearland,3,Pediatrics,My kids actually like coming to this pediatric office. The pediatric team is wonderful with them.
+PS-0055,2026-07-09,The Heights,4,Annual physical,Such a kind and helpful staff. They went out of their way to fit me in.
+PS-0056,2026-07-10,Katy,5,Follow-up,"My doctor, Dr. Nguyen, followed up personally about my asthma which I really appreciated."
+PS-0057,2026-07-11,The Heights,5,Primary care,"The doctor, Dr. Patel, explained my treatment plan clearly and I feel confident about it. The staff, from the front desk to the nurses, were friendly, patient and professional."
+PS-0058,2026-07-11,Pearland,5,Primary care,Virtual visit was easy to set up and started right on time.
+PS-0059,2026-07-11,Spring,4,Pediatrics,"Such a kind and helpful staff. They went out of their way to fit me in. Best doctor I have had in years. Thorough, caring and never made me feel rushed."
+PS-0060,2026-07-11,Pearland,1,Annual physical,My appointment was at 1:45 but the wait was almost an hour before I was seen.
+PS-0061,2026-07-12,The Heights,2,Pediatrics,I was told someone would call with a follow-up on my referral and I never heard back. The office exam rooms were spotless and comfortable. Please fix this.
+PS-0062,2026-07-13,Katy,5,Pediatrics,The office exam rooms were spotless and comfortable.
+PS-0063,2026-07-15,Pearland,3,Sick visit,Still waiting for my lab results. It has been 8 days and no one has called with a follow-up. The staff made me feel welcome and never rushed me. Would definitely recommend.
+PS-0064,2026-07-15,Sugar Land,5,Primary care,The nursing staff took their time and explained everything about my blood pressure.
+PS-0065,2026-07-15,Katy,3,Pediatrics,"I was told someone would call with a follow-up on my referral and I never heard back. The doctor, Dr. Alvarez, explained my treatment plan clearly and I feel confident about it."
+PS-0066,2026-07-16,Pearland,1,Sick visit,It is very hard to get a same-week appointment by phone and the online scheduler shows nothing open.
+PS-0067,2026-07-16,Sugar Land,5,Annual physical,My kids actually like coming to this pediatric office. The pediatric team is wonderful with them.
+PS-0068,2026-07-16,Katy,1,Follow-up,Still waiting for my lab results. It has been 8 days and no one has called with a follow-up.
+PS-0069,2026-07-16,Katy,2,Annual physical,Still waiting for my lab results. It has been 10 days and no one has called with a follow-up.
+PS-0070,2026-07-16,Katy,2,Follow-up,Follow-up after my visit was poor. I had to chase down my test results myself.
+PS-0071,2026-07-16,The Heights,4,Pediatrics,Parking lot is always full and the restrooms could use attention.
+PS-0072,2026-07-16,Spring,4,Primary care,Still waiting for my lab results. It has been 10 days and no one has called with a follow-up. My kids actually like coming to this pediatric office. The pediatric team is wonderful with them.
+PS-0073,2026-07-17,Pearland,2,Follow-up,It is very hard to get a same-week appointment by phone and the online scheduler shows nothing open.
+PS-0074,2026-07-18,The Heights,4,Primary care,"The doctor, Dr. Brooks, explained my treatment plan clearly and I feel confident about it."
+PS-0075,2026-07-20,Pearland,1,Follow-up,The phone tree is frustrating and I was transferred and dropped twice.
+PS-0076,2026-07-21,The Heights,5,Follow-up,"Best doctor I have had in years. Thorough, caring and never made me feel rushed."
+PS-0077,2026-07-21,The Heights,5,Primary care,The nursing staff took their time and explained everything about my back pain.
+PS-0078,2026-07-21,The Heights,5,Primary care,"My doctor, Dr. Patel, really listened and answered all my questions about my diabetes."
+PS-0079,2026-07-21,Sugar Land,1,Follow-up,"Follow-up after my visit was poor. I had to chase down my test results myself. I understand clinics run behind, but waiting 75 minutes every visit is too much."
+PS-0080,2026-07-21,Sugar Land,5,Sick visit,"Best doctor I have had in years. Thorough, caring and never made me feel rushed. The nursing staff took their time and explained everything about my thyroid issue."
+PS-0081,2026-07-21,The Heights,4,Sick visit,The staff made me feel welcome and never rushed me.
+PS-0082,2026-07-22,Spring,3,Sick visit,The portal keeps logging me out and I could not download my results.
+PS-0083,2026-07-22,Katy,5,Follow-up,Telehealth saved me a trip across town and the doctor still covered everything.
+PS-0084,2026-07-22,Spring,2,Annual physical,My appointment was at 3:15 but the wait was almost an hour before I was seen.
+PS-0085,2026-07-23,Pearland,2,Primary care,It is very hard to get a same-week appointment by phone and the online scheduler shows nothing open.
+PS-0086,2026-07-23,Pearland,2,Follow-up,It is very hard to get a same-week appointment by phone and the online scheduler shows nothing open. Billing is a mess. Nobody could explain the $275 balance on my bill.
+PS-0087,2026-07-24,The Heights,3,Primary care,"Such a kind and helpful staff. They went out of their way to fit me in. Best doctor I have had in years. Thorough, caring and never made me feel rushed. Would definitely recommend."
+PS-0088,2026-07-25,Katy,5,Follow-up,My kids actually like coming to this pediatric office. The pediatric team is wonderful with them. I love the patient portal for requesting refills online. Quick and painless.
+PS-0089,2026-07-25,Sugar Land,5,Pediatrics,"The staff, from the front desk to the nurses, were friendly, patient and professional."
+PS-0090,2026-07-25,Pearland,4,Sick visit,The portal keeps logging me out and I could not download my results.
+PS-0091,2026-07-25,Sugar Land,3,Annual physical,The office building is a bit hard to navigate but the signage helped once I found the entrance.
+PS-0092,2026-07-25,Katy,4,Primary care,Kayla on the front desk staff was warm and remembered my name.
+PS-0093,2026-07-25,Spring,5,Primary care,"My doctor, Dr. Nguyen, followed up personally about my asthma which I really appreciated. Thank you!"
+PS-0094,2026-07-26,Pearland,2,Primary care,The phone tree is frustrating and I was transferred and dropped twice. I received a bill for $95 that does not match what the front desk quoted me. Please fix this.
+PS-0095,2026-07-26,The Heights,4,Sick visit,Beatriz on the front desk staff was warm and remembered my name.
+PS-0096,2026-07-27,Katy,5,Primary care,"The doctor, Dr. Hernandez, explained my treatment plan clearly and I feel confident about it."
+PS-0097,2026-07-28,Spring,2,Annual physical,Still waiting for my lab results. It has been 10 days and no one has called with a follow-up.
+PS-0098,2026-07-29,The Heights,3,Sick visit,"My doctor, Dr. Kim, really listened and answered all my questions about my blood pressure."
+PS-0099,2026-07-29,Spring,4,Pediatrics,Virtual visit was easy to set up and started right on time.
+PS-0100,2026-07-29,Spring,4,Follow-up,"The staff, from the front desk to the nurses, were friendly, patient and professional."
+PS-0101,2026-07-31,Spring,4,Pediatrics,"Still waiting for my lab results. It has been 12 days and no one has called with a follow-up. The doctor, Dr. Kim, explained my treatment plan clearly and I feel confident about it. Thank you!"
+PS-0102,2026-07-31,Sugar Land,5,Sick visit,Virtual visit was easy to set up and started right on time.
+PS-0103,2026-08-01,Katy,5,Follow-up,"My doctor, Dr. Kim, followed up personally about my migraines which I really appreciated."
+PS-0104,2026-08-01,The Heights,2,Pediatrics,I was told someone would call with a follow-up on my referral and I never heard back. The office exam rooms were spotless and comfortable.
+PS-0105,2026-08-02,The Heights,4,Annual physical,Tom on the front desk staff was warm and remembered my name.
+PS-0106,2026-08-02,Pearland,4,Follow-up,"My doctor, Dr. Sullivan, really listened and answered all my questions about my asthma. The office building is a bit hard to navigate but the signage helped once I found the entrance."
+PS-0107,2026-08-03,The Heights,5,Annual physical,Great pediatric care. Patient and gentle with my kids and toddler during shots. Would definitely recommend.
+PS-0108,2026-08-04,Spring,1,Primary care,Got charged a copay twice on my bill and it took three calls to get it corrected. I am considering switching clinics.
+PS-0109,2026-08-04,Pearland,2,Follow-up,"Getting an appointment took weeks because nobody returns phone calls. The doctor, Dr. Okafor, explained my treatment plan clearly and I feel confident about it."
+PS-0110,2026-08-06,The Heights,1,Primary care,My appointment was at 9:15 but the wait was almost an hour before I was seen. Please fix this.
+PS-0111,2026-08-06,Sugar Land,1,Follow-up,I had a long wait: 45 minutes past my appointment time before anyone called me back.
+PS-0112,2026-08-07,Pearland,3,Follow-up,"I left two voicemails on the phone line to reschedule and never got a call back. Best doctor I have had in years. Thorough, caring and never made me feel rushed. I will be back."
+PS-0113,2026-08-09,The Heights,5,Sick visit,Such a kind and helpful staff. They went out of their way to fit me in. I will be back.
+PS-0114,2026-08-09,Spring,2,Sick visit,Great pediatric care. Patient and gentle with my kids and toddler during shots. Still waiting for my lab results. It has been 14 days and no one has called with a follow-up.
+PS-0115,2026-08-09,Katy,1,Annual physical,"My kids actually like coming to this pediatric office. The pediatric team is wonderful with them. The office is clean, modern and easy to find with plenty of parking. When I told the front desk I had chest pain I was asked to wait 40 minutes before anyone checked on me."
+PS-0116,2026-08-10,Spring,5,Pediatrics,Beatriz on the front desk staff was warm and remembered my name.
+PS-0117,2026-08-10,The Heights,5,Annual physical,Dre on the front desk staff was warm and remembered my name. Parking lot is always full and the restrooms could use attention.
+PS-0118,2026-08-11,Spring,4,Pediatrics,The office exam rooms were spotless and comfortable.
+PS-0119,2026-08-11,Sugar Land,2,Annual physical,Follow-up after my visit was poor. I had to chase down my test results myself. The phone tree is frustrating and I was transferred and dropped twice.
+PS-0120,2026-08-11,Pearland,3,Primary care,"The staff, from the front desk to the nurses, were friendly, patient and professional. I will be back."
+PS-0121,2026-08-13,The Heights,1,Primary care,Follow-up after my visit was poor. I had to chase down my test results myself.
+PS-0122,2026-08-13,Sugar Land,4,Annual physical,"Best doctor I have had in years. Thorough, caring and never made me feel rushed. Thank you!"
+PS-0123,2026-08-15,Sugar Land,5,Annual physical,"The staff, from the front desk to the nurses, were friendly, patient and professional. Thank you!"
+PS-0124,2026-08-15,The Heights,4,Annual physical,Great pediatric care. Patient and gentle with my kids and toddler during shots. Such a kind and helpful staff. They went out of their way to fit me in.
+PS-0125,2026-08-15,Katy,3,Annual physical,"Online check-in through the portal saved me time, though it is a little clunky."
+PS-0126,2026-08-15,Sugar Land,4,Sick visit,The office building is a bit hard to navigate but the signage helped once I found the entrance.
+PS-0127,2026-08-17,Katy,3,Sick visit,I spent 40 minutes on hold with billing trying to dispute a charge. Virtual visit was easy to set up and started right on time.
+PS-0128,2026-08-17,Katy,4,Follow-up,the receptionist on the front desk staff was warm and remembered my name.
+PS-0129,2026-08-17,Spring,3,Sick visit,"I understand clinics run behind, but waiting 30 minutes every visit is too much. Such a kind and helpful staff. They went out of their way to fit me in."
+PS-0130,2026-08-19,Spring,4,Sick visit,"Online check-in through the portal saved me time, though it is a little clunky. Thank you!"
+PS-0131,2026-08-20,Spring,4,Annual physical,The staff made me feel welcome and never rushed me. The office building is a bit hard to navigate but the signage helped once I found the entrance. Thank you!
+PS-0132,2026-08-20,Sugar Land,2,Primary care,My appointment was at 9:15 but the wait was almost an hour before I was seen. My kids actually like coming to this pediatric office. The pediatric team is wonderful with them.
+PS-0133,2026-08-21,Katy,5,Sick visit,"Best doctor I have had in years. Thorough, caring and never made me feel rushed."
+PS-0134,2026-08-21,Katy,4,Primary care,The nursing staff took their time and explained everything about my blood pressure.
+PS-0135,2026-08-22,Spring,1,Pediatrics,"Got charged a copay twice on my bill and it took three calls to get it corrected. I understand clinics run behind, but waiting 25 minutes every visit is too much."
+PS-0136,2026-08-23,Sugar Land,5,Pediatrics,"The staff, from the front desk to the nurses, were friendly, patient and professional."
+PS-0137,2026-08-24,Sugar Land,3,Primary care,"Billing is a mess. Nobody could explain the $212 balance on my bill. My doctor, Dr. Brooks, really listened and answered all my questions about my migraines. Would definitely recommend."
+PS-0138,2026-08-25,Pearland,2,Sick visit,Nobody answers the phone. I called 3 times before giving up and driving over.
+PS-0139,2026-08-26,Pearland,3,Pediatrics,Long wait times again. The front desk could not tell me how much longer the wait would be. Jamal on the front desk staff was warm and remembered my name.
+PS-0140,2026-08-27,Pearland,3,Pediatrics,Follow-up after my visit was poor. I had to chase down my test results myself.
+PS-0141,2026-08-27,The Heights,3,Sick visit,My telehealth visit was convenient and the video quality was great. I was told someone would call with a follow-up on my referral and I never heard back.
+PS-0142,2026-08-27,Katy,4,Follow-up,Virtual visit was easy to set up and started right on time. I had a long wait: 60 minutes past my appointment time before anyone called me back.
+PS-0143,2026-08-28,The Heights,4,Sick visit,"The doctor, Dr. Kim, explained my treatment plan clearly and I feel confident about it. My kids actually like coming to this pediatric office. The pediatric team is wonderful with them. I will be back."
+PS-0144,2026-08-30,Katy,4,Follow-up,My telehealth visit was convenient and the video quality was great.
+PS-0145,2026-08-30,Sugar Land,5,Follow-up,The patient portal makes it easy to see lab results and message my doctor.
+PS-0146,2026-08-31,Katy,5,Primary care,"The doctor, Dr. Patel, explained my treatment plan clearly and I feel confident about it. Would definitely recommend."
+PS-0147,2026-08-31,Pearland,5,Primary care,the nurse on the front desk staff was warm and remembered my name.
+PS-0148,2026-08-31,Pearland,4,Annual physical,Parking lot is always full and the restrooms could use attention.
+PS-0149,2026-09-01,Katy,5,Primary care,My telehealth visit was convenient and the video quality was great. Marisol on the front desk staff was warm and remembered my name.
+PS-0150,2026-09-01,Katy,4,Annual physical,"My doctor, Dr. Okafor, really listened and answered all my questions about my blood pressure."
+PS-0151,2026-09-03,The Heights,3,Primary care,Such a kind and helpful staff. They went out of their way to fit me in. I will be back.
+PS-0152,2026-09-03,Katy,4,Annual physical,"Best doctor I have had in years. Thorough, caring and never made me feel rushed. The office building is a bit hard to navigate but the signage helped once I found the entrance. Thank you!"
+PS-0153,2026-09-03,Pearland,1,Pediatrics,Follow-up after my visit was poor. I had to chase down my test results myself.
+PS-0154,2026-09-04,The Heights,5,Follow-up,"The doctor, Dr. Kim, explained my treatment plan clearly and I feel confident about it."
+PS-0155,2026-09-04,Katy,5,Primary care,"The office is clean, modern and easy to find with plenty of parking. My kids actually like coming to this pediatric office. The pediatric team is wonderful with them."
+PS-0156,2026-09-05,The Heights,5,Sick visit,"Best doctor I have had in years. Thorough, caring and never made me feel rushed. Marisol on the front desk staff was warm and remembered my name. Thank you!"
+PS-0157,2026-09-05,The Heights,4,Primary care,"My doctor, Dr. Sullivan, really listened and answered all my questions about my migraines."
+PS-0158,2026-09-06,Spring,4,Primary care,I love the patient portal for requesting refills online. Quick and painless. Such a kind and helpful staff. They went out of their way to fit me in.
+PS-0159,2026-09-06,The Heights,4,Follow-up,"Online check-in through the portal saved me time, though it is a little clunky. The staff made me feel welcome and never rushed me. I will be back."
+PS-0160,2026-09-06,Sugar Land,2,Annual physical,"My doctor, Dr. Okafor, followed up personally about my asthma which I really appreciated. I had a long wait: 40 minutes past my appointment time before anyone called me back. I will be back."
+PS-0161,2026-09-07,Spring,5,Sick visit,My telehealth visit was convenient and the video quality was great.
+PS-0162,2026-09-07,Katy,1,Annual physical,I spent 40 minutes on hold with billing trying to dispute a charge.
+PS-0163,2026-09-08,Spring,4,Pediatrics,"My doctor, Dr. Brooks, really listened and answered all my questions about my diabetes. I understand clinics run behind, but waiting 55 minutes every visit is too much."
+PS-0164,2026-09-08,Spring,3,Annual physical,I left two voicemails on the phone line to reschedule and never got a call back. Telehealth saved me a trip across town and the doctor still covered everything.
+PS-0165,2026-09-10,Spring,4,Annual physical,I love the patient portal for requesting refills online. Quick and painless.
+PS-0166,2026-09-10,Katy,4,Sick visit,My kids actually like coming to this pediatric office. The pediatric team is wonderful with them. Long wait times again. The front desk could not tell me how much longer the wait would be.
+PS-0167,2026-09-11,Spring,1,Pediatrics,I spent 40 minutes on hold with billing trying to dispute a charge. I had a long wait: 50 minutes past my appointment time before anyone called me back.
+PS-0168,2026-09-11,Katy,4,Annual physical,The staff made me feel welcome and never rushed me.
+PS-0169,2026-09-11,Katy,3,Pediatrics,My telehealth visit was convenient and the video quality was great. My kids actually like coming to this pediatric office. The pediatric team is wonderful with them.
+PS-0170,2026-09-11,Pearland,2,Sick visit,Follow-up after my visit was poor. I had to chase down my test results myself. Please fix this.
+PS-0171,2026-09-12,Sugar Land,1,Annual physical,Long wait times again. The front desk could not tell me how much longer the wait would be.
+PS-0172,2026-09-12,Katy,1,Primary care,I was told someone would call with a follow-up on my referral and I never heard back.
+PS-0173,2026-09-12,Katy,5,Primary care,Still waiting for my lab results. It has been 8 days and no one has called with a follow-up. Telehealth saved me a trip across town and the doctor still covered everything. I will be back.
+PS-0174,2026-09-13,Pearland,5,Sick visit,Marisol on the front desk staff was warm and remembered my name. Thank you!
+PS-0175,2026-09-13,Pearland,4,Pediatrics,Great pediatric care. Patient and gentle with my kids and toddler during shots.
+PS-0176,2026-09-13,Sugar Land,1,Pediatrics,The waiting room was packed and I sat for 45 minutes even though I had a scheduled slot. Please fix this.
+PS-0177,2026-09-14,Sugar Land,5,Primary care,"My doctor, Dr. Hernandez, followed up personally about my blood pressure which I really appreciated."
+PS-0178,2026-09-14,The Heights,4,Sick visit,"The doctor, Dr. Alvarez, explained my treatment plan clearly and I feel confident about it. The nursing staff took their time and explained everything about my back pain."
+PS-0179,2026-09-15,Pearland,2,Annual physical,I was told someone would call with a follow-up on my referral and I never heard back.
+PS-0180,2026-09-16,The Heights,4,Annual physical,"the receptionist on the front desk staff was warm and remembered my name. The office is clean, modern and easy to find with plenty of parking."
+PS-0181,2026-09-16,Pearland,4,Primary care,"My doctor, Dr. Brooks, followed up personally about my migraines which I really appreciated. The office is clean, modern and easy to find with plenty of parking."
+PS-0182,2026-09-17,Sugar Land,1,Annual physical,I had a long wait: 30 minutes past my appointment time before anyone called me back.
+PS-0183,2026-09-18,Pearland,5,Primary care,"The doctor, Dr. Sullivan, explained my treatment plan clearly and I feel confident about it. I will be back."
+PS-0184,2026-09-19,Pearland,5,Annual physical,"The patient portal makes it easy to see lab results and message my doctor. The doctor, Dr. Nguyen, explained my treatment plan clearly and I feel confident about it."
+PS-0185,2026-09-19,The Heights,5,Annual physical,"The doctor, Dr. Brooks, explained my treatment plan clearly and I feel confident about it. The office is clean, modern and easy to find with plenty of parking."
+PS-0186,2026-09-23,Pearland,4,Sick visit,"Online check-in through the portal saved me time, though it is a little clunky. The nursing staff took their time and explained everything about my asthma."
+PS-0187,2026-09-24,Spring,3,Primary care,Parking lot is always full and the restrooms could use attention. The patient portal makes it easy to see lab results and message my doctor.
+PS-0188,2026-09-25,Spring,5,Pediatrics,"My doctor, Dr. Okafor, followed up personally about my diabetes which I really appreciated."
+PS-0189,2026-09-25,Sugar Land,3,Pediatrics,Parking lot is always full and the restrooms could use attention.
+PS-0190,2026-09-26,Pearland,5,Annual physical,Parking lot is always full and the restrooms could use attention. The portal keeps logging me out and I could not download my results.
+PS-0191,2026-09-26,Katy,1,Sick visit,Still waiting for my lab results. It has been 14 days and no one has called with a follow-up. Billing is a mess. Nobody could explain the $340 balance on my bill.
+PS-0192,2026-09-27,Sugar Land,1,Follow-up,"I understand clinics run behind, but waiting 30 minutes every visit is too much."
+PS-0193,2026-09-28,Sugar Land,2,Primary care,Still waiting for my lab results. It has been 8 days and no one has called with a follow-up.
+PS-0194,2026-09-28,Katy,4,Follow-up,"Best doctor I have had in years. Thorough, caring and never made me feel rushed."
+PS-0195,2026-09-29,Sugar Land,3,Follow-up,Virtual visit was easy to set up and started right on time. Long wait times again. The front desk could not tell me how much longer the wait would be.
+PS-0196,2026-09-30,The Heights,4,Primary care,Marisol on the front desk staff was warm and remembered my name.
+PS-0197,2026-09-30,The Heights,5,Pediatrics,"My doctor, Dr. Brooks, really listened and answered all my questions about my diabetes."
+PS-0198,2026-09-30,Spring,5,Sick visit,"The staff, from the front desk to the nurses, were friendly, patient and professional."
+PS-0199,2026-09-30,Pearland,3,Sick visit,I received a bill for $95 that does not match what the front desk quoted me.
+PS-0200,2026-10-01,Pearland,1,Annual physical,Getting an appointment took weeks because nobody returns phone calls.
+PS-0201,2026-10-01,Sugar Land,4,Annual physical,"My doctor, Dr. Hernandez, really listened and answered all my questions about my asthma. The nursing staff took their time and explained everything about my back pain."
+PS-0202,2026-10-01,Katy,3,Pediatrics,Such a kind and helpful staff. They went out of their way to fit me in. The portal keeps logging me out and I could not download my results.
+PS-0203,2026-10-02,Katy,2,Follow-up,Billing is a mess. Nobody could explain the $160 balance on my bill.
+PS-0204,2026-10-02,Pearland,2,Primary care,Billing is a mess. Nobody could explain the $275 balance on my bill.
+PS-0205,2026-10-02,Katy,2,Primary care,"The staff, from the front desk to the nurses, were friendly, patient and professional. I received a bill for $95 that does not match what the front desk quoted me."
+PS-0206,2026-10-02,Pearland,5,Follow-up,The staff made me feel welcome and never rushed me.
+PS-0207,2026-10-03,Spring,3,Annual physical,"My doctor, Dr. Sullivan, really listened and answered all my questions about my thyroid issue. The new billing statements are confusing and I cannot tell what insurance actually paid."
+PS-0208,2026-10-03,Katy,5,Pediatrics,Great pediatric care. Patient and gentle with my kids and toddler during shots. The nursing staff took their time and explained everything about my back pain.
+PS-0209,2026-10-04,Pearland,4,Follow-up,"Online check-in through the portal saved me time, though it is a little clunky."
+PS-0210,2026-10-05,The Heights,4,Annual physical,"Best doctor I have had in years. Thorough, caring and never made me feel rushed."
+PS-0211,2026-10-05,Pearland,4,Pediatrics,"Best doctor I have had in years. Thorough, caring and never made me feel rushed. The nursing staff took their time and explained everything about my back pain."
+PS-0212,2026-10-06,Spring,4,Annual physical,I love the patient portal for requesting refills online. Quick and painless.
+PS-0213,2026-10-06,Katy,4,Annual physical,The office exam rooms were spotless and comfortable.
+PS-0214,2026-10-06,Katy,3,Follow-up,"The staff, from the front desk to the nurses, were friendly, patient and professional. My doctor, Dr. Sullivan, followed up personally about my blood pressure which I really appreciated."
+PS-0215,2026-10-06,Spring,2,Pediatrics,The new billing statements are confusing and I cannot tell what insurance actually paid. I was told someone would call with a follow-up on my referral and I never heard back. Please fix this.
+PS-0216,2026-10-06,Katy,3,Sick visit,"I received a bill for $340 that does not match what the front desk quoted me. The staff, from the front desk to the nurses, were friendly, patient and professional."
+PS-0217,2026-10-07,Spring,3,Primary care,"I spent 40 minutes on hold with billing trying to dispute a charge. The doctor, Dr. Brooks, explained my treatment plan clearly and I feel confident about it."
+PS-0218,2026-10-07,Spring,1,Annual physical,I spent 40 minutes on hold with billing trying to dispute a charge. My son had an allergic reaction to the medication that was prescribed and no one has called us back.
+PS-0219,2026-10-08,The Heights,5,Follow-up,My kids actually like coming to this pediatric office. The pediatric team is wonderful with them.
+PS-0220,2026-10-08,Pearland,3,Sick visit,"Best doctor I have had in years. Thorough, caring and never made me feel rushed. I left two voicemails on the phone line to reschedule and never got a call back."
+PS-0221,2026-10-09,Sugar Land,4,Primary care,The patient portal makes it easy to see lab results and message my doctor.
+PS-0222,2026-10-09,Katy,5,Annual physical,The staff made me feel welcome and never rushed me.
+PS-0223,2026-10-09,Katy,4,Annual physical,Virtual visit was easy to set up and started right on time.
+PS-0224,2026-10-10,Pearland,5,Sick visit,The staff made me feel welcome and never rushed me.
+PS-0225,2026-10-10,The Heights,3,Annual physical,"Got charged a copay twice on my bill and it took three calls to get it corrected. My doctor, Dr. Alvarez, followed up personally about my blood pressure which I really appreciated."
+PS-0226,2026-10-11,Pearland,1,Annual physical,Follow-up after my visit was poor. I had to chase down my test results myself. I received a bill for $340 that does not match what the front desk quoted me.
+PS-0227,2026-10-11,Katy,3,Sick visit,I received a bill for $340 that does not match what the front desk quoted me.
+PS-0228,2026-10-13,Katy,4,Annual physical,"My doctor, Dr. Nguyen, followed up personally about my blood pressure which I really appreciated."
+PS-0229,2026-10-13,Sugar Land,3,Primary care,I received a bill for $212 that does not match what the front desk quoted me.
+PS-0230,2026-10-14,Pearland,4,Pediatrics,"The doctor, Dr. Okafor, explained my treatment plan clearly and I feel confident about it."
+PS-0231,2026-10-14,Katy,1,Follow-up,Got charged a copay twice on my bill and it took three calls to get it corrected.
+PS-0232,2026-10-15,Katy,1,Pediatrics,The new billing statements are confusing and I cannot tell what insurance actually paid.
+PS-0233,2026-10-15,Pearland,1,Sick visit,"The staff, from the front desk to the nurses, were friendly, patient and professional. My records were emailed to another patient by mistake. That is a serious privacy violation."
+PS-0234,2026-10-16,Katy,4,Sick visit,"My doctor, Dr. Kim, really listened and answered all my questions about my migraines."
+PS-0235,2026-10-16,Sugar Land,2,Annual physical,The waiting room was packed and I sat for 40 minutes even though I had a scheduled slot. Disappointed overall.
+PS-0236,2026-10-18,Spring,2,Annual physical,Billing is a mess. Nobody could explain the $212 balance on my bill.
+PS-0237,2026-10-19,Katy,5,Pediatrics,Such a kind and helpful staff. They went out of their way to fit me in. Great pediatric care. Patient and gentle with my kids and toddler during shots.
+PS-0238,2026-10-21,Sugar Land,2,Follow-up,I received a bill for $160 that does not match what the front desk quoted me.
+PS-0239,2026-10-22,The Heights,3,Pediatrics,The office exam rooms were spotless and comfortable.
+PS-0240,2026-10-22,Spring,4,Sick visit,"The office is clean, modern and easy to find with plenty of parking. My doctor, Dr. Hernandez, really listened and answered all my questions about my thyroid issue."
+PS-0241,2026-10-23,Katy,5,Primary care,Such a kind and helpful staff. They went out of their way to fit me in.
+PS-0242,2026-10-23,Sugar Land,1,Sick visit,"Check-in was slow and the new kiosk kept freezing, so the wait grew and visits ran late."
+PS-0243,2026-10-25,Pearland,5,Sick visit,Great pediatric care. Patient and gentle with my kids and toddler during shots.
+PS-0244,2026-10-27,Katy,1,Follow-up,Still waiting for my lab results. It has been 12 days and no one has called with a follow-up.
+PS-0245,2026-10-27,The Heights,4,Sick visit,"My doctor, Dr. Brooks, followed up personally about my back pain which I really appreciated."
+PS-0246,2026-10-28,Sugar Land,1,Annual physical,The waiting room was packed and I sat for 55 minutes even though I had a scheduled slot.
+PS-0247,2026-10-31,Pearland,1,Primary care,Got charged a copay twice on my bill and it took three calls to get it corrected. I was told someone would call with a follow-up on my referral and I never heard back.
+PS-0248,2026-10-31,Sugar Land,2,Annual physical,The new billing statements are confusing and I cannot tell what insurance actually paid.
+PS-0249,2026-10-31,Spring,2,Follow-up,I was told someone would call with a follow-up on my referral and I never heard back. Got charged a copay twice on my bill and it took three calls to get it corrected.
+PS-0250,2026-11-01,Katy,1,Annual physical,The new billing statements are confusing and I cannot tell what insurance actually paid.
+PS-0251,2026-11-01,Sugar Land,4,Follow-up,"I love the patient portal for requesting refills online. Quick and painless. The staff, from the front desk to the nurses, were friendly, patient and professional."
+PS-0252,2026-11-02,The Heights,5,Primary care,My kids actually like coming to this pediatric office. The pediatric team is wonderful with them.
+PS-0253,2026-11-02,Katy,2,Sick visit,I had a long wait: 55 minutes past my appointment time before anyone called me back.
+PS-0254,2026-11-03,The Heights,5,Annual physical,"Best doctor I have had in years. Thorough, caring and never made me feel rushed."
+PS-0255,2026-11-03,Spring,2,Pediatrics,"My doctor, Dr. Patel, really listened and answered all my questions about my migraines. My elderly father fell in the hallway and nobody came to help for several minutes."
+PS-0256,2026-11-04,Sugar Land,3,Annual physical,Billing is a mess. Nobody could explain the $340 balance on my bill.
+PS-0257,2026-11-04,Katy,1,Follow-up,The new billing statements are confusing and I cannot tell what insurance actually paid.
+PS-0258,2026-11-04,Spring,4,Pediatrics,Such a kind and helpful staff. They went out of their way to fit me in. Would definitely recommend.
+PS-0259,2026-11-05,The Heights,5,Annual physical,"The office is clean, modern and easy to find with plenty of parking. The staff, from the front desk to the nurses, were friendly, patient and professional."
+PS-0260,2026-11-05,The Heights,1,Primary care,Still waiting for my lab results. It has been 6 days and no one has called with a follow-up. Please fix this.
+PS-0261,2026-11-05,The Heights,5,Annual physical,"The staff, from the front desk to the nurses, were friendly, patient and professional."
+PS-0262,2026-11-06,Katy,5,Sick visit,"My doctor, Dr. Kim, really listened and answered all my questions about my asthma."
+PS-0263,2026-11-06,Katy,1,Primary care,Billing is a mess. Nobody could explain the $480 balance on my bill.
+PS-0264,2026-11-07,Sugar Land,3,Pediatrics,The office exam rooms were spotless and comfortable.
+PS-0265,2026-11-07,Katy,5,Annual physical,"My doctor, Dr. Patel, really listened and answered all my questions about my migraines."
+PS-0266,2026-11-07,Katy,4,Primary care,"The nursing staff took their time and explained everything about my migraines. Best doctor I have had in years. Thorough, caring and never made me feel rushed."
+PS-0267,2026-11-07,Spring,3,Sick visit,The nursing staff took their time and explained everything about my thyroid issue. The new billing statements are confusing and I cannot tell what insurance actually paid.
+PS-0268,2026-11-08,Pearland,5,Follow-up,"The doctor, Dr. Okafor, explained my treatment plan clearly and I feel confident about it."
+PS-0269,2026-11-08,Pearland,3,Follow-up,Marisol on the front desk staff was warm and remembered my name. I spent 40 minutes on hold with billing trying to dispute a charge.
+PS-0270,2026-11-09,Sugar Land,3,Sick visit,Great pediatric care. Patient and gentle with my kids and toddler during shots. I spent 40 minutes on hold with billing trying to dispute a charge.
+PS-0271,2026-11-09,Sugar Land,3,Annual physical,Long wait times again. The front desk could not tell me how much longer the wait would be. The staff made me feel welcome and never rushed me.
+PS-0272,2026-11-10,Sugar Land,2,Follow-up,Long wait times again. The front desk could not tell me how much longer the wait would be.
+PS-0273,2026-11-11,The Heights,5,Follow-up,Great pediatric care. Patient and gentle with my kids and toddler during shots. Dre on the front desk staff was warm and remembered my name.
+PS-0274,2026-11-14,Spring,5,Sick visit,Virtual visit was easy to set up and started right on time.
+PS-0275,2026-11-14,Sugar Land,5,Annual physical,"The doctor, Dr. Kim, explained my treatment plan clearly and I feel confident about it."
+PS-0276,2026-11-14,Pearland,5,Sick visit,Beatriz on the front desk staff was warm and remembered my name.
+PS-0277,2026-11-14,The Heights,5,Pediatrics,The staff made me feel welcome and never rushed me.
+PS-0278,2026-11-14,Sugar Land,2,Primary care,"Such a kind and helpful staff. They went out of their way to fit me in. Check-in was slow and the new kiosk kept freezing, so the wait grew and visits ran late."
+PS-0279,2026-11-14,Pearland,2,Pediatrics,I spent 40 minutes on hold with billing trying to dispute a charge.
+PS-0280,2026-11-15,Spring,2,Sick visit,My appointment was at 1:45 but the wait was almost an hour before I was seen.
+PS-0281,2026-11-15,Spring,2,Follow-up,Got charged a copay twice on my bill and it took three calls to get it corrected.
+PS-0282,2026-11-16,Spring,2,Sick visit,Billing is a mess. Nobody could explain the $340 balance on my bill.
+PS-0283,2026-11-17,Katy,1,Primary care,I received a bill for $275 that does not match what the front desk quoted me.
+PS-0284,2026-11-17,Pearland,3,Follow-up,"The doctor, Dr. Brooks, explained my treatment plan clearly and I feel confident about it. Got charged a copay twice on my bill and it took three calls to get it corrected."
+PS-0285,2026-11-18,Pearland,2,Sick visit,Nobody answers the phone. I called 6 times before giving up and driving over.
+PS-0286,2026-11-19,Pearland,1,Follow-up,The waiting room was packed and I sat for 55 minutes even though I had a scheduled slot.
+PS-0287,2026-11-20,Sugar Land,3,Sick visit,My telehealth visit was convenient and the video quality was great. The waiting room was packed and I sat for 40 minutes even though I had a scheduled slot.
+PS-0288,2026-11-20,Katy,5,Annual physical,Such a kind and helpful staff. They went out of their way to fit me in.
+PS-0289,2026-11-21,The Heights,5,Follow-up,"The office is clean, modern and easy to find with plenty of parking. The staff made me feel welcome and never rushed me."
+PS-0290,2026-11-21,Sugar Land,2,Pediatrics,"I understand clinics run behind, but waiting 30 minutes every visit is too much."
+PS-0291,2026-11-21,Sugar Land,3,Annual physical,The office exam rooms were spotless and comfortable. I spent 40 minutes on hold with billing trying to dispute a charge.
+PS-0292,2026-11-21,The Heights,4,Annual physical,Such a kind and helpful staff. They went out of their way to fit me in. Thank you!
+PS-0293,2026-11-23,Katy,5,Follow-up,Great pediatric care. Patient and gentle with my kids and toddler during shots.
+PS-0294,2026-11-23,Katy,3,Annual physical,"My doctor, Dr. Alvarez, followed up personally about my diabetes which I really appreciated. I love the patient portal for requesting refills online. Quick and painless."
+PS-0295,2026-11-28,Katy,2,Pediatrics,"My doctor, Dr. Nguyen, followed up personally about my thyroid issue which I really appreciated. Long wait times again. The front desk could not tell me how much longer the wait would be."
+PS-0296,2026-11-29,Sugar Land,5,Primary care,"Best doctor I have had in years. Thorough, caring and never made me feel rushed."
+PS-0297,2026-11-29,Katy,1,Sick visit,My kids actually like coming to this pediatric office. The pediatric team is wonderful with them. The doctor missed that I am allergic to penicillin even though it is on my chart.
+PS-0298,2026-11-30,Katy,2,Primary care,I was told someone would call with a follow-up on my referral and I never heard back. I am considering switching clinics.
+PS-0299,2026-11-30,The Heights,4,Annual physical,"My doctor, Dr. Nguyen, really listened and answered all my questions about my thyroid issue."
+PS-0300,2026-11-30,Sugar Land,2,Annual physical,The waiting room was packed and I sat for 75 minutes even though I had a scheduled slot. Please fix this.

@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.cache/
+.mypy_cache/
+fastembed_cache/
+screenshots/
+.streamlit/secrets.toml
+.env
+*.log
+.DS_Store

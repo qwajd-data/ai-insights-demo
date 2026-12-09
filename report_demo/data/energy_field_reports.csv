@@ -1,0 +1,201 @@
+report_id,date,yard,job_score,job_type,field_notes
+FR-0001,2026-06-02,Baytown,3,Valves,Relief valve P-330 lifted below set pressure. Valve replaced and tagged for follow-up testing. Turnaround finished a day early with no rework. Client operations manager was pleased.
+FR-0002,2026-06-04,Baytown,3,Emergency call-out,Relief valve P-101 lifted below set pressure. Valve replaced and tagged for follow-up testing.
+FR-0003,2026-06-04,Katy Shop,3,Inspection,Safety check: all crew members had the required PPE and gas monitors calibrated before entry. Valve P-330 was passing and leaking at the packing. Repacked and torqued to spec.
+FR-0004,2026-06-04,Pasadena,2,Emergency call-out,Customer praised the clear communication and daily updates from the crew lead. Parts shipment arrived incomplete again and the crew stood by for 2 hours.
+FR-0005,2026-06-05,Pasadena,3,Valves,Crew waited 4 hours at the gate for site access and a permit signoff. Relief valve C-17 lifted below set pressure. Valve replaced and tagged for follow-up testing.
+FR-0006,2026-06-05,Katy Shop,3,Rotating equipment,Preventive maintenance visit completed. Oil analysis looked good and no issues were found. Permit and JSA paperwork was incomplete and had to be redone before work could start. Customer satisfied.
+FR-0007,2026-06-05,Channelview,4,Rotating equipment,Preventive maintenance on HX-3 found early wear and avoided an unplanned shutdown. Customer satisfied.
+FR-0008,2026-06-07,Baytown,3,Emergency call-out,Pump seal failure on HX-3 caused a minor leak. Replaced the pump seal and restarted without issues. Repair completed on time and under budget. Customer thanked the crew.
+FR-0009,2026-06-08,Baytown,3,Emergency call-out,Replaced mechanical seal on pump HX-3 after vibration alarm. Pump tested and returned to service.
+FR-0010,2026-06-09,Pasadena,2,Emergency call-out,Preventive maintenance visit completed. Oil analysis looked good and no issues were found. Control valve on V-88 sticking. Cleaned the valve actuator and recalibrated positioner.
+FR-0011,2026-06-09,Baytown,2,Inspection,"Could not complete repair on P-330 because the parts, a control valve actuator, had not arrived. Customer is frustrated. Follow-up needed."
+FR-0012,2026-06-09,Katy Shop,5,Inspection,Safety check: all crew members had the required PPE and gas monitors calibrated before entry.
+FR-0013,2026-06-09,Baytown,2,Turnaround,Pre-job safety meeting covered lockout tagout and confined space procedures. Zero safety incidents. Replaced control valve actuator on pump C-17 after vibration alarm. Pump tested and returned to service.
+FR-0014,2026-06-09,Pasadena,1,Turnaround,Crew waited 4 hours at the gate for site access and a permit signoff.
+FR-0015,2026-06-14,Pasadena,4,Turnaround,Customer praised the clear communication and daily updates from the crew lead. Safety check: all crew members had the required PPE and gas monitors calibrated before entry.
+FR-0016,2026-06-14,Pasadena,4,Emergency call-out,"Customer praised the crew for professionalism and a clean work area. Crew was short a technician, so staffing meant 2 hours of overtime to finish the job. Customer satisfied."
+FR-0017,2026-06-15,Channelview,4,Rotating equipment,Preventive maintenance on T-12 found early wear and avoided an unplanned shutdown.
+FR-0018,2026-06-15,Baytown,4,Emergency call-out,Relief valve P-204 lifted below set pressure. Valve replaced and tagged for follow-up testing. Spent 2 hours on paperwork because job tickets did not match the work order numbers.
+FR-0019,2026-06-15,Katy Shop,3,Turnaround,Valve P-330 was passing and leaking at the packing. Repacked and torqued to spec. Follow-up needed.
+FR-0020,2026-06-17,Baytown,2,Rotating equipment,Job delayed 10 days waiting on parts: the gasket kit. Supplier shows backorder with no firm date.
+FR-0021,2026-06-17,Baytown,4,Emergency call-out,Replaced gasket kit on pump T-12 after vibration alarm. Pump tested and returned to service.
+FR-0022,2026-06-20,Katy Shop,2,Turnaround,Control valve on P-330 sticking. Cleaned the valve actuator and recalibrated positioner.
+FR-0023,2026-06-20,Baytown,2,Inspection,Customer was not ready for the scheduled shutdown so site access was delayed and the crew lost most of the shift.
+FR-0024,2026-06-21,Channelview,5,Rotating equipment,Customer praised the crew for professionalism and a clean work area. Customer satisfied.
+FR-0025,2026-06-22,Pasadena,1,Emergency call-out,Another delay on parts from the supplier. We had to take V-88 offline longer than planned. Valve P-101 was passing and leaking at the packing. Repacked and torqued to spec.
+FR-0026,2026-06-22,Baytown,3,Turnaround,"Crew was short a technician, so staffing meant 6 hours of overtime to finish the job. Preventive maintenance on V-88 found early wear and avoided an unplanned shutdown."
+FR-0027,2026-06-23,Katy Shop,4,Turnaround,Permit and JSA paperwork was incomplete and had to be redone before work could start. Repair completed on time and under budget. Customer thanked the crew.
+FR-0028,2026-06-23,Baytown,2,Emergency call-out,Customer was not ready for the scheduled shutdown so site access was delayed and the crew lost most of the shift.
+FR-0029,2026-06-24,Katy Shop,2,Emergency call-out,Relief valve HX-3 lifted below set pressure. Valve replaced and tagged for follow-up testing. Follow-up needed.
+FR-0030,2026-06-24,Baytown,3,Inspection,Valve P-101 was passing and leaking at the packing. Repacked and torqued to spec. Job completed ahead of schedule and the customer signed off the same day.
+FR-0031,2026-06-25,Pasadena,2,Inspection,Delayed by hot work permit approval and site escorts not available. Pump seal failure on P-101 caused a minor leak. Replaced the pump seal and restarted without issues.
+FR-0032,2026-06-26,Channelview,3,Rotating equipment,Centrifugal pump P-204 tripped on high temperature. Found worn pump bearings and recommended a full overhaul. Customer was not happy with the delay.
+FR-0033,2026-06-26,Baytown,3,Rotating equipment,Permit and JSA paperwork was incomplete and had to be redone before work could start.
+FR-0034,2026-06-27,Baytown,4,Valves,Pre-job safety meeting covered lockout tagout and confined space procedures. Zero safety incidents. Job completed ahead of schedule and the customer signed off the same day. No follow-up required.
+FR-0035,2026-06-28,Katy Shop,2,Emergency call-out,Customer billing paperwork requires duplicate entry between the handheld and the paper log. Follow-up needed.
+FR-0036,2026-06-30,Baytown,3,Turnaround,Relief valve C-17 lifted below set pressure. Valve replaced and tagged for follow-up testing. Customer was not happy with the delay.
+FR-0037,2026-06-30,Channelview,3,Rotating equipment,Turnaround finished a day early with no rework. Client operations manager was pleased. Customer satisfied.
+FR-0038,2026-07-02,Baytown,1,Turnaround,Relief valve C-17 lifted below set pressure. Valve replaced and tagged for follow-up testing. Parts shipment arrived incomplete again and the crew stood by for 6 hours. H2S alarm sounded during the job and one crew member reported feeling lightheaded.
+FR-0039,2026-07-02,Channelview,1,Rotating equipment,Pre-job safety meeting covered lockout tagout and confined space procedures. Zero safety incidents. Oily water spilled toward a storm drain before the crew deployed a containment boom.
+FR-0040,2026-07-05,Pasadena,3,Inspection,Preventive maintenance on C-17 found early wear and avoided an unplanned shutdown. Customer billing paperwork requires duplicate entry between the handheld and the paper log.
+FR-0041,2026-07-07,Pasadena,2,Rotating equipment,Valve P-204 was passing and leaking at the packing. Repacked and torqued to spec. Customer was not happy with the delay.
+FR-0042,2026-07-10,Channelview,2,Valves,Near miss while lifting a motor with the crane. Load swung when the rigger lost sight of the signal person. Replaced bearing set on pump V-88 after vibration alarm. Pump tested and returned to service.
+FR-0043,2026-07-12,Channelview,5,Emergency call-out,Job completed ahead of schedule and the customer signed off the same day.
+FR-0044,2026-07-12,Baytown,1,Rotating equipment,"Customer was not ready for the scheduled shutdown so site access was delayed and the crew lost most of the shift. Crew was short a technician, so staffing meant 2 hours of overtime to finish the job."
+FR-0045,2026-07-12,Channelview,2,Turnaround,Near miss reported: a loose sling shackle was caught during pre-lift inspection. Relief valve T-12 lifted below set pressure. Valve replaced and tagged for follow-up testing.
+FR-0046,2026-07-14,Baytown,2,Turnaround,Control valve on T-12 sticking. Cleaned the valve actuator and recalibrated positioner. Turnaround finished a day early with no rework. Client operations manager was pleased.
+FR-0047,2026-07-15,Katy Shop,4,Turnaround,Repair completed on time and under budget. Customer thanked the crew.
+FR-0048,2026-07-16,Channelview,1,Inspection,Delayed by hot work permit approval and site escorts not available. Customer was not happy with the delay.
+FR-0049,2026-07-18,Pasadena,4,Inspection,Delayed by hot work permit approval and site escorts not available. Customer praised the teamwork and asked for the same crew on the next outage.
+FR-0050,2026-07-20,Katy Shop,4,Inspection,Preventive maintenance visit completed. Oil analysis looked good and no issues were found.
+FR-0051,2026-07-21,Pasadena,3,Rotating equipment,Centrifugal pump HX-3 tripped on high temperature. Found worn pump bearings and recommended a full overhaul. Follow-up needed.
+FR-0052,2026-07-21,Pasadena,2,Inspection,"Could not complete repair on HX-3 because the parts, a bearing set, had not arrived. Customer is frustrated."
+FR-0053,2026-07-22,Katy Shop,2,Inspection,Understaffed again. Crew staffing suffered when two techs were pulled to another site mid-shift. Customer was not happy with the delay.
+FR-0054,2026-07-22,Channelview,3,Valves,Near miss: spotter was not in position during a crane lift and the load came close to a pipe rack. Work stopped for review. Another delay on parts from the supplier. We had to take C-17 offline longer than planned.
+FR-0055,2026-07-23,Katy Shop,4,Rotating equipment,Understaffed again. Crew staffing suffered when two techs were pulled to another site mid-shift. Customer praised the teamwork and asked for the same crew on the next outage.
+FR-0056,2026-07-23,Pasadena,4,Turnaround,Job completed ahead of schedule and the customer signed off the same day.
+FR-0057,2026-07-23,Pasadena,2,Rotating equipment,Centrifugal pump V-88 tripped on high temperature. Found worn pump bearings and recommended a full overhaul. Customer was not ready for the scheduled shutdown so site access was delayed and the crew lost most of the shift.
+FR-0058,2026-07-25,Baytown,5,Rotating equipment,Safety check: all crew members had the required PPE and gas monitors calibrated before entry.
+FR-0059,2026-07-26,Baytown,2,Inspection,Spent 4 hours on paperwork because job tickets did not match the work order numbers.
+FR-0060,2026-07-26,Baytown,2,Turnaround,Centrifugal pump P-204 tripped on high temperature. Found worn pump bearings and recommended a full overhaul.
+FR-0061,2026-07-28,Channelview,1,Emergency call-out,Near miss reported: a loose sling shackle was caught during pre-lift inspection. Customer was not happy with the delay.
+FR-0062,2026-07-31,Channelview,3,Valves,Control valve on C-17 sticking. Cleaned the valve actuator and recalibrated positioner.
+FR-0063,2026-07-31,Channelview,3,Turnaround,Valve P-101 was passing and leaking at the packing. Repacked and torqued to spec. Parts shipment arrived incomplete again and the crew stood by for 2 hours.
+FR-0064,2026-07-31,Katy Shop,2,Turnaround,Preventive maintenance visit completed. Oil analysis looked good and no issues were found. Permit and JSA paperwork was incomplete and had to be redone before work could start.
+FR-0065,2026-08-03,Katy Shop,2,Rotating equipment,Replaced control valve actuator on pump V-88 after vibration alarm. Pump tested and returned to service.
+FR-0066,2026-08-06,Pasadena,2,Emergency call-out,"Could not complete repair on HX-3 because the parts, a bearing set, had not arrived. Customer is frustrated. Preventive maintenance on C-17 found early wear and avoided an unplanned shutdown."
+FR-0067,2026-08-06,Katy Shop,4,Emergency call-out,Centrifugal pump P-204 tripped on high temperature. Found worn pump bearings and recommended a full overhaul.
+FR-0068,2026-08-07,Katy Shop,3,Turnaround,Replaced control valve actuator on pump V-88 after vibration alarm. Pump tested and returned to service.
+FR-0069,2026-08-08,Channelview,3,Valves,Repair completed on time and under budget. Customer thanked the crew. Near miss: spotter was not in position during a crane lift and the load came close to a pipe rack. Work stopped for review.
+FR-0070,2026-08-08,Pasadena,4,Inspection,Repair completed on time and under budget. Customer thanked the crew. Control valve on V-88 sticking. Cleaned the valve actuator and recalibrated positioner. No follow-up required.
+FR-0071,2026-08-09,Channelview,4,Emergency call-out,Customer praised the teamwork and asked for the same crew on the next outage. Replaced control valve actuator on pump HX-3 after vibration alarm. Pump tested and returned to service.
+FR-0072,2026-08-10,Baytown,3,Inspection,Pump seal failure on P-101 caused a minor leak. Replaced the pump seal and restarted without issues. Customer praised the crew for professionalism and a clean work area.
+FR-0073,2026-08-10,Baytown,2,Valves,"Crew was short a technician, so staffing meant 6 hours of overtime to finish the job. Permit and JSA paperwork was incomplete and had to be redone before work could start."
+FR-0074,2026-08-11,Pasadena,3,Rotating equipment,Customer billing paperwork requires duplicate entry between the handheld and the paper log. Preventive maintenance visit completed. Oil analysis looked good and no issues were found.
+FR-0075,2026-08-13,Katy Shop,1,Inspection,The app update broke photo uploads. Had to email pictures from my phone.
+FR-0076,2026-08-13,Channelview,3,Turnaround,Crew waited 6 hours at the gate for site access and a permit signoff. Customer billing paperwork requires duplicate entry between the handheld and the paper log.
+FR-0077,2026-08-13,Pasadena,3,Emergency call-out,Crew fatigue was a concern after back-to-back night shifts and overtime.
+FR-0078,2026-08-13,Katy Shop,3,Turnaround,Pre-job safety meeting covered lockout tagout and confined space procedures. Zero safety incidents.
+FR-0079,2026-08-14,Pasadena,2,Turnaround,Centrifugal pump P-101 tripped on high temperature. Found worn pump bearings and recommended a full overhaul.
+FR-0080,2026-08-14,Channelview,2,Valves,Customer was not ready for the scheduled shutdown so site access was delayed and the crew lost most of the shift.
+FR-0081,2026-08-18,Channelview,5,Emergency call-out,Turnaround finished a day early with no rework. Client operations manager was pleased. Customer satisfied.
+FR-0082,2026-08-18,Channelview,5,Turnaround,Customer praised the crew for professionalism and a clean work area.
+FR-0083,2026-08-21,Baytown,5,Inspection,Job completed ahead of schedule and the customer signed off the same day.
+FR-0084,2026-08-21,Katy Shop,3,Turnaround,Customer was not ready for the scheduled shutdown so site access was delayed and the crew lost most of the shift. Replaced mechanical seal on pump C-17 after vibration alarm. Pump tested and returned to service.
+FR-0085,2026-08-22,Baytown,5,Valves,Customer praised the teamwork and asked for the same crew on the next outage. Customer satisfied.
+FR-0086,2026-08-24,Baytown,1,Inspection,Near miss reported: a loose sling shackle was caught during pre-lift inspection.
+FR-0087,2026-08-25,Baytown,3,Turnaround,Crew waited 4 hours at the gate for site access and a permit signoff. Replaced bearing set on pump C-17 after vibration alarm. Pump tested and returned to service.
+FR-0088,2026-08-25,Pasadena,2,Valves,Crew waited 8 hours at the gate for site access and a permit signoff.
+FR-0089,2026-08-25,Katy Shop,5,Rotating equipment,Customer praised the crew for professionalism and a clean work area.
+FR-0090,2026-08-26,Baytown,4,Emergency call-out,Valve HX-3 was passing and leaking at the packing. Repacked and torqued to spec. Customer praised the clear communication and daily updates from the crew lead.
+FR-0091,2026-08-26,Baytown,1,Inspection,Near miss while lifting a motor with the crane. Load swung when the rigger lost sight of the signal person.
+FR-0092,2026-08-27,Baytown,3,Turnaround,Pump seal failure on P-101 caused a minor leak. Replaced the pump seal and restarted without issues.
+FR-0093,2026-08-28,Channelview,5,Inspection,Turnaround finished a day early with no rework. Client operations manager was pleased. Customer satisfied.
+FR-0094,2026-08-28,Baytown,4,Turnaround,Repair completed on time and under budget. Customer thanked the crew.
+FR-0095,2026-08-30,Katy Shop,5,Rotating equipment,Customer praised the crew for professionalism and a clean work area.
+FR-0096,2026-09-01,Baytown,2,Turnaround,Job delayed 5 days waiting on parts: the gasket kit. Supplier shows backorder with no firm date. Customer was not happy with the delay.
+FR-0097,2026-09-01,Channelview,3,Turnaround,Safety toolbox talk held before work and PPE checks completed. No incidents. No follow-up required.
+FR-0098,2026-09-02,Baytown,2,Valves,Job delayed 3 days waiting on parts: the mechanical seal. Supplier shows backorder with no firm date.
+FR-0099,2026-09-02,Channelview,5,Turnaround,Customer praised the teamwork and asked for the same crew on the next outage.
+FR-0100,2026-09-02,Pasadena,4,Inspection,Preventive maintenance on V-88 found early wear and avoided an unplanned shutdown.
+FR-0101,2026-09-03,Pasadena,3,Turnaround,Preventive maintenance visit completed. Oil analysis looked good and no issues were found. Spent 8 hours on paperwork because job tickets did not match the work order numbers.
+FR-0102,2026-09-03,Baytown,2,Turnaround,"Another delay on parts from the supplier. We had to take P-101 offline longer than planned. Small fire in the electrical panel during startup, extinguished by the crew. Unit is shut down."
+FR-0103,2026-09-04,Pasadena,3,Turnaround,Pump seal failure on C-17 caused a minor leak. Replaced the pump seal and restarted without issues.
+FR-0104,2026-09-04,Pasadena,3,Rotating equipment,Valve V-88 was passing and leaking at the packing. Repacked and torqued to spec.
+FR-0105,2026-09-05,Pasadena,2,Rotating equipment,Safety toolbox talk held before work and PPE checks completed. No incidents. Scaffolding around P-204 looked unsafe with missing toe boards and an untagged platform.
+FR-0106,2026-09-06,Baytown,4,Rotating equipment,Customer praised the clear communication and daily updates from the crew lead.
+FR-0107,2026-09-07,Channelview,2,Emergency call-out,Customer billing paperwork requires duplicate entry between the handheld and the paper log. Near miss: spotter was not in position during a crane lift and the load came close to a pipe rack. Work stopped for review.
+FR-0108,2026-09-08,Channelview,4,Inspection,Repair completed on time and under budget. Customer thanked the crew.
+FR-0109,2026-09-09,Baytown,4,Turnaround,Turnaround finished a day early with no rework. Client operations manager was pleased. Parts shipment arrived incomplete again and the crew stood by for 3 hours.
+FR-0110,2026-09-10,Pasadena,5,Emergency call-out,Customer praised the clear communication and daily updates from the crew lead.
+FR-0111,2026-09-11,Pasadena,4,Rotating equipment,Repair completed on time and under budget. Customer thanked the crew.
+FR-0112,2026-09-12,Katy Shop,2,Inspection,Spent 8 hours on paperwork because job tickets did not match the work order numbers.
+FR-0113,2026-09-12,Channelview,2,Turnaround,Understaffed again. Crew staffing suffered when two techs were pulled to another site mid-shift. Follow-up needed.
+FR-0114,2026-09-13,Katy Shop,5,Rotating equipment,Pump seal failure on C-17 caused a minor leak. Replaced the pump seal and restarted without issues. Pre-job safety meeting covered lockout tagout and confined space procedures. Zero safety incidents.
+FR-0115,2026-09-16,Channelview,4,Emergency call-out,Job completed ahead of schedule and the customer signed off the same day. Customer praised the clear communication and daily updates from the crew lead.
+FR-0116,2026-09-18,Katy Shop,5,Rotating equipment,Turnaround finished a day early with no rework. Client operations manager was pleased. Pre-job safety meeting covered lockout tagout and confined space procedures. Zero safety incidents. No follow-up required.
+FR-0117,2026-09-18,Channelview,3,Inspection,Customer was not ready for the scheduled shutdown so site access was delayed and the crew lost most of the shift. Customer praised the crew for professionalism and a clean work area.
+FR-0118,2026-09-19,Katy Shop,4,Valves,Parts shipment arrived incomplete again and the crew stood by for 6 hours. Job completed ahead of schedule and the customer signed off the same day.
+FR-0119,2026-09-19,Channelview,5,Valves,Preventive maintenance on V-88 found early wear and avoided an unplanned shutdown.
+FR-0120,2026-09-20,Pasadena,5,Turnaround,Preventive maintenance visit completed. Oil analysis looked good and no issues were found.
+FR-0121,2026-09-21,Channelview,5,Emergency call-out,Preventive maintenance on P-204 found early wear and avoided an unplanned shutdown.
+FR-0122,2026-09-22,Pasadena,3,Turnaround,Safety check: all crew members had the required PPE and gas monitors calibrated before entry. Near miss reported: a loose sling shackle was caught during pre-lift inspection.
+FR-0123,2026-09-24,Channelview,2,Turnaround,Customer billing paperwork requires duplicate entry between the handheld and the paper log. Gas leak detected near flange on P-101. The area was evacuated and has not yet been cleared.
+FR-0124,2026-09-24,Pasadena,5,Rotating equipment,Safety toolbox talk held before work and PPE checks completed. No incidents.
+FR-0125,2026-09-25,Baytown,4,Turnaround,Customer praised the crew for professionalism and a clean work area. Pump seal failure on T-12 caused a minor leak. Replaced the pump seal and restarted without issues. No follow-up required.
+FR-0126,2026-09-25,Baytown,3,Valves,Centrifugal pump HX-3 tripped on high temperature. Found worn pump bearings and recommended a full overhaul. Job completed ahead of schedule and the customer signed off the same day. Customer satisfied.
+FR-0127,2026-09-25,Channelview,2,Valves,Near miss reported: a loose sling shackle was caught during pre-lift inspection. Understaffed again. Crew staffing suffered when two techs were pulled to another site mid-shift.
+FR-0128,2026-09-25,Baytown,3,Inspection,Customer was not ready for the scheduled shutdown so site access was delayed and the crew lost most of the shift.
+FR-0129,2026-09-28,Pasadena,4,Valves,"Replaced control valve actuator on pump P-204 after vibration alarm. Pump tested and returned to service. Crew was short a technician, so staffing meant 3 hours of overtime to finish the job. Customer was not happy with the delay."
+FR-0130,2026-09-30,Baytown,2,Emergency call-out,Parts shipment arrived incomplete again and the crew stood by for 2 hours.
+FR-0131,2026-10-02,Channelview,4,Inspection,Safety check: all crew members had the required PPE and gas monitors calibrated before entry. Delayed by hot work permit approval and site escorts not available.
+FR-0132,2026-10-02,Channelview,3,Turnaround,Crew waited 2 hours at the gate for site access and a permit signoff. Preventive maintenance on T-12 found early wear and avoided an unplanned shutdown.
+FR-0133,2026-10-02,Pasadena,5,Turnaround,Turnaround finished a day early with no rework. Client operations manager was pleased.
+FR-0134,2026-10-04,Pasadena,2,Rotating equipment,The handheld ticketing app crashed twice and I lost my notes for the job. Follow-up needed.
+FR-0135,2026-10-05,Channelview,1,Turnaround,"Could not complete repair on P-101 because the parts, a control valve actuator, had not arrived. Customer is frustrated."
+FR-0136,2026-10-06,Baytown,3,Inspection,The app update broke photo uploads. Had to email pictures from my phone. Repair completed on time and under budget. Customer thanked the crew. Customer satisfied.
+FR-0137,2026-10-06,Channelview,3,Turnaround,The handheld ticketing app crashed twice and I lost my notes for the job.
+FR-0138,2026-10-06,Pasadena,5,Inspection,Customer praised the teamwork and asked for the same crew on the next outage. No follow-up required.
+FR-0139,2026-10-07,Katy Shop,4,Emergency call-out,Replaced gasket kit on pump HX-3 after vibration alarm. Pump tested and returned to service.
+FR-0140,2026-10-07,Pasadena,5,Valves,Safety toolbox talk held before work and PPE checks completed. No incidents.
+FR-0141,2026-10-07,Baytown,1,Rotating equipment,Another delay on parts from the supplier. We had to take V-88 offline longer than planned. Customer was not happy with the delay.
+FR-0142,2026-10-08,Katy Shop,2,Rotating equipment,Preventive maintenance visit completed. Oil analysis looked good and no issues were found.
+FR-0143,2026-10-09,Pasadena,1,Inspection,Crew waited 8 hours at the gate for site access and a permit signoff.
+FR-0144,2026-10-09,Channelview,3,Turnaround,"Turnaround finished a day early with no rework. Client operations manager was pleased. Could not complete repair on V-88 because the parts, a bearing set, had not arrived. Customer is frustrated."
+FR-0145,2026-10-09,Baytown,2,Rotating equipment,Customer was not ready for the scheduled shutdown so site access was delayed and the crew lost most of the shift.
+FR-0146,2026-10-11,Baytown,4,Rotating equipment,Customer praised the teamwork and asked for the same crew on the next outage. The app update broke photo uploads. Had to email pictures from my phone.
+FR-0147,2026-10-11,Channelview,4,Inspection,Customer praised the clear communication and daily updates from the crew lead. Permit and JSA paperwork was incomplete and had to be redone before work could start.
+FR-0148,2026-10-11,Pasadena,2,Emergency call-out,Valve C-17 was passing and leaking at the packing. Repacked and torqued to spec.
+FR-0149,2026-10-11,Channelview,3,Valves,Centrifugal pump P-330 tripped on high temperature. Found worn pump bearings and recommended a full overhaul. Near miss reported: a loose sling shackle was caught during pre-lift inspection.
+FR-0150,2026-10-13,Katy Shop,2,Valves,The handheld ticketing app crashed twice and I lost my notes for the job.
+FR-0151,2026-10-13,Channelview,3,Rotating equipment,Near miss reported: a loose sling shackle was caught during pre-lift inspection. Valve V-88 was passing and leaking at the packing. Repacked and torqued to spec.
+FR-0152,2026-10-13,Pasadena,2,Rotating equipment,Spent 4 hours on paperwork because job tickets did not match the work order numbers. Pump seal failure on HX-3 caused a minor leak. Replaced the pump seal and restarted without issues.
+FR-0153,2026-10-14,Baytown,4,Valves,Repair completed on time and under budget. Customer thanked the crew. Delayed by hot work permit approval and site escorts not available.
+FR-0154,2026-10-15,Katy Shop,1,Inspection,The ticket app would not sync at the site and the crew re-entered everything at the shop.
+FR-0155,2026-10-15,Pasadena,1,Rotating equipment,The app update broke photo uploads. Had to email pictures from my phone. Job delayed 7 days waiting on parts: the control valve actuator. Supplier shows backorder with no firm date.
+FR-0156,2026-10-15,Baytown,5,Valves,Preventive maintenance on T-12 found early wear and avoided an unplanned shutdown.
+FR-0157,2026-10-19,Pasadena,4,Turnaround,Centrifugal pump V-88 tripped on high temperature. Found worn pump bearings and recommended a full overhaul.
+FR-0158,2026-10-19,Pasadena,5,Turnaround,Customer praised the teamwork and asked for the same crew on the next outage.
+FR-0159,2026-10-21,Channelview,2,Rotating equipment,Parts shipment arrived incomplete again and the crew stood by for 2 hours. Near miss reported: a loose sling shackle was caught during pre-lift inspection.
+FR-0160,2026-10-23,Channelview,2,Inspection,The app update broke photo uploads. Had to email pictures from my phone.
+FR-0161,2026-10-23,Channelview,5,Valves,Preventive maintenance visit completed. Oil analysis looked good and no issues were found.
+FR-0162,2026-10-23,Channelview,5,Turnaround,Customer praised the teamwork and asked for the same crew on the next outage.
+FR-0163,2026-10-25,Baytown,1,Rotating equipment,"Could not complete repair on HX-3 because the parts, a mechanical seal, had not arrived. Customer is frustrated. Centrifugal pump P-101 tripped on high temperature. Found worn pump bearings and recommended a full overhaul. Follow-up needed."
+FR-0164,2026-10-25,Baytown,1,Inspection,Job delayed 3 days waiting on parts: the bearing set. Supplier shows backorder with no firm date.
+FR-0165,2026-10-26,Katy Shop,2,Turnaround,Replaced pressure transmitter on pump HX-3 after vibration alarm. Pump tested and returned to service. Control valve on P-101 sticking. Cleaned the valve actuator and recalibrated positioner.
+FR-0166,2026-10-26,Baytown,1,Emergency call-out,"Spent 6 hours on paperwork because job tickets did not match the work order numbers. Could not complete repair on HX-3 because the parts, a gasket kit, had not arrived. Customer is frustrated. Customer was not happy with the delay."
+FR-0167,2026-10-28,Katy Shop,1,Turnaround,Preventive maintenance visit completed. Oil analysis looked good and no issues were found. Pump seal failure on P-330 caused a minor leak. Replaced the pump seal and restarted without issues. Pressure vessel T-12 was found operating above its rated limit. Needs immediate engineering review.
+FR-0168,2026-10-28,Channelview,2,Turnaround,The handheld ticketing app crashed twice and I lost my notes for the job.
+FR-0169,2026-10-30,Channelview,4,Valves,Safety check: all crew members had the required PPE and gas monitors calibrated before entry.
+FR-0170,2026-10-30,Katy Shop,2,Rotating equipment,Crew fatigue was a concern after back-to-back night shifts and overtime. Customer was not ready for the scheduled shutdown so site access was delayed and the crew lost most of the shift.
+FR-0171,2026-11-02,Baytown,3,Inspection,Centrifugal pump HX-3 tripped on high temperature. Found worn pump bearings and recommended a full overhaul.
+FR-0172,2026-11-02,Katy Shop,4,Valves,Valve P-330 was passing and leaking at the packing. Repacked and torqued to spec. Customer praised the clear communication and daily updates from the crew lead.
+FR-0173,2026-11-02,Pasadena,3,Valves,Replaced control valve actuator on pump P-204 after vibration alarm. Pump tested and returned to service.
+FR-0174,2026-11-03,Baytown,4,Valves,The ticket app would not sync at the site and the crew re-entered everything at the shop. Repair completed on time and under budget. Customer thanked the crew.
+FR-0175,2026-11-03,Baytown,5,Emergency call-out,Customer praised the crew for professionalism and a clean work area. Customer satisfied.
+FR-0176,2026-11-05,Pasadena,4,Emergency call-out,Customer praised the clear communication and daily updates from the crew lead.
+FR-0177,2026-11-05,Pasadena,3,Rotating equipment,Valve C-17 was passing and leaking at the packing. Repacked and torqued to spec. Replaced pressure transmitter on pump V-88 after vibration alarm. Pump tested and returned to service.
+FR-0178,2026-11-05,Baytown,3,Turnaround,Replaced mechanical seal on pump P-101 after vibration alarm. Pump tested and returned to service. A technician injured his hand while removing a coupling guard and was sent for medical evaluation.
+FR-0179,2026-11-06,Pasadena,4,Emergency call-out,Repair completed on time and under budget. Customer thanked the crew. Centrifugal pump P-101 tripped on high temperature. Found worn pump bearings and recommended a full overhaul.
+FR-0180,2026-11-08,Pasadena,1,Turnaround,Near miss reported: a loose sling shackle was caught during pre-lift inspection.
+FR-0181,2026-11-08,Pasadena,3,Valves,Valve P-330 was passing and leaking at the packing. Repacked and torqued to spec. Customer billing paperwork requires duplicate entry between the handheld and the paper log.
+FR-0182,2026-11-09,Katy Shop,1,Emergency call-out,The ticket app would not sync at the site and the crew re-entered everything at the shop.
+FR-0183,2026-11-10,Pasadena,2,Turnaround,The handheld ticketing app crashed twice and I lost my notes for the job. Pump seal failure on P-101 caused a minor leak. Replaced the pump seal and restarted without issues.
+FR-0184,2026-11-10,Channelview,2,Rotating equipment,"Crew was short a technician, so staffing meant 8 hours of overtime to finish the job. Customer was not ready for the scheduled shutdown so site access was delayed and the crew lost most of the shift. Customer was not happy with the delay."
+FR-0185,2026-11-10,Baytown,2,Valves,The handheld ticketing app crashed twice and I lost my notes for the job.
+FR-0186,2026-11-12,Channelview,1,Inspection,"Could not complete repair on P-101 because the parts, a gasket kit, had not arrived. Customer is frustrated."
+FR-0187,2026-11-13,Katy Shop,4,Valves,Customer billing paperwork requires duplicate entry between the handheld and the paper log. Customer praised the teamwork and asked for the same crew on the next outage.
+FR-0188,2026-11-13,Channelview,5,Valves,Customer praised the teamwork and asked for the same crew on the next outage.
+FR-0189,2026-11-13,Baytown,2,Inspection,Valve P-204 was passing and leaking at the packing. Repacked and torqued to spec. Crew waited 8 hours at the gate for site access and a permit signoff.
+FR-0190,2026-11-14,Pasadena,2,Turnaround,Spent 4 hours on paperwork because job tickets did not match the work order numbers. Near miss reported: a loose sling shackle was caught during pre-lift inspection.
+FR-0191,2026-11-14,Channelview,1,Inspection,Customer was not ready for the scheduled shutdown so site access was delayed and the crew lost most of the shift.
+FR-0192,2026-11-14,Channelview,4,Emergency call-out,Pump seal failure on P-204 caused a minor leak. Replaced the pump seal and restarted without issues. Follow-up needed.
+FR-0193,2026-11-15,Channelview,2,Turnaround,Crew waited 4 hours at the gate for site access and a permit signoff.
+FR-0194,2026-11-21,Channelview,4,Turnaround,The ticket app would not sync at the site and the crew re-entered everything at the shop.
+FR-0195,2026-11-22,Katy Shop,2,Rotating equipment,Pump seal failure on HX-3 caused a minor leak. Replaced the pump seal and restarted without issues. Customer was not happy with the delay.
+FR-0196,2026-11-23,Pasadena,5,Rotating equipment,Repair completed on time and under budget. Customer thanked the crew.
+FR-0197,2026-11-23,Katy Shop,3,Inspection,Crew waited 6 hours at the gate for site access and a permit signoff. Another delay on parts from the supplier. We had to take V-88 offline longer than planned.
+FR-0198,2026-11-24,Baytown,2,Rotating equipment,The handheld ticketing app crashed twice and I lost my notes for the job. Parts shipment arrived incomplete again and the crew stood by for 2 hours.
+FR-0199,2026-11-26,Baytown,1,Valves,Parts shipment arrived incomplete again and the crew stood by for 4 hours.
+FR-0200,2026-11-28,Katy Shop,4,Inspection,Job completed ahead of schedule and the customer signed off the same day.
