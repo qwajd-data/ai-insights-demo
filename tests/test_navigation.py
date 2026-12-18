@@ -21,7 +21,7 @@ at = AppTest.from_file(str(ROOT / "streamlit_app.py"), default_timeout=180).run(
 check("home renders without exception", not at.exception, [e.value for e in at.exception])
 html = " ".join(m.value for m in at.markdown)
 check("home: brand + tagline", "Lucid Path Advisory" in html and "AI &amp; Data Advisory, Houston" in html.replace("&", "&amp;") or "AI & Data Advisory, Houston" in html)
-check("home: Book a consult mailto", 'href="mailto:Qwajd98@gmail.com' in html and "Book a consult" in html)
+check("home: Book a consult mailto", 'href="mailto:qaseem@lucidpathadvisory.com' in html and "Book a consult" in html)
 check("home: portfolio link", "https://qwajd98.github.io" in html)
 check("home: LinkedIn link", "https://www.linkedin.com/in/qaseem-wajd-2083a9164" in html)
 check("home: synthetic-data note", "All demos use synthetic data" in html)
