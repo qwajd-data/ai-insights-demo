@@ -84,4 +84,4 @@ Last results: see [docs/VERIFICATION.md](docs/VERIFICATION.md).
 
 MIT, © 2026 Lucid Path Advisory. See [LICENSE](LICENSE).
 
-Contact: [Qwajd98@gmail.com](mailto:Qwajd98@gmail.com) · [Portfolio](https://qwajd98.github.io) · [LinkedIn](https://www.linkedin.com/in/qaseem-wajd-2083a9164)
+Contact: [qaseem@lucidpathadvisory.com](mailto:qaseem@lucidpathadvisory.com) · [Website](https://lucidpathadvisory.com/) · [Portfolio](https://qwajd98.github.io) · [LinkedIn](https://www.linkedin.com/in/qaseem-wajd-2083a9164)
