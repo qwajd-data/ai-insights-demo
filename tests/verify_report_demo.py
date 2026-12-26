@@ -34,7 +34,7 @@ for name, meta in data_gen.DATASETS.items():
     st_res = at.session_state["rep_result"] if "rep_result" in at.session_state else None
     ok_app = (not at.exception and not at.error and st_res is not None
               and st_res["meta"]["n"] == meta["rows"]
-              and "OFFLINE MODE" in page
+              and "Offline" in page
               and "Executive summary" in " ".join(h.value for h in at.subheader)
               and len(at.tabs) == 7 and len(at.session_state["rep_pdf"]) > 40_000)
     # 2) pipeline + report files

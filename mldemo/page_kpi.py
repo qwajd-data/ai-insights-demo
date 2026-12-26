@@ -1,4 +1,4 @@
-"""Executive KPI dashboard + forecast overlay (demo of a Tableau / Power BI style engagement)."""
+"""Executive KPI dashboard with a forecast overlay."""
 from __future__ import annotations
 
 import pandas as pd
@@ -8,7 +8,7 @@ import streamlit as st
 from . import datagen
 from .datagen import LOCATIONS, SERVICE_LINES
 from .page_forecast import cached_forecast
-from .theme import AMBER, BLUE, GREEN, GREY, NAVY, PALETTE, RED, TEAL, card, hero, insight, money, style
+from .theme import AMBER, BLUE, NAVY, PALETTE, TEAL, card, hero, insight, money, style
 
 
 def _agg(d: pd.DataFrame) -> dict:
@@ -34,9 +34,8 @@ def render():
     months = sorted(kpi["month"].unique())
     labels = [pd.Timestamp(m).strftime("%b %Y") for m in months]
 
-    hero("Executive KPI Dashboard + Forecast",
-         "The same multi-location business, as a live dashboard: filter, compare, drill down and see the next quarter - "
-         "the kind of build normally delivered in Tableau or Power BI.")
+    hero("Executive KPI Dashboard",
+         "Filter by period, location, and service line, then compare sites and review the next-quarter forecast.")
 
     # ------------------------------------------------------------ filters
     with st.container(border=True):
@@ -60,7 +59,7 @@ def render():
         prior = kpi[(kpi["month"] >= months[p0]) & (kpi["month"] < m0) & kpi["location"].isin(locs) & kpi["service_line"].isin(sls)]
     A = _agg(cur)
     B = _agg(prior) if prior is not None and len(prior) else None
-    plabel = f"vs prior {n_m} mo" if B else "no prior period"
+    plabel = "vs prior" if B else "no prior period"
 
     # ------------------------------------------------------- forecast (reuse use case 3)
     fcm = None
@@ -86,7 +85,7 @@ def render():
                      delta_fmt="{:+.1f} pts", sub=plabel, delta_label=plabel)
     with cs[3]: card("Visits", f"{A['visits']:,.0f}", delta=_pct(A["visits"], B["visits"]) if B else None, sub=plabel, delta_label=plabel)
     with cs[4]: card("Revenue / visit", f"${A['rpv']:,.0f}", delta=_pct(A["rpv"], B["rpv"]) if B else None, sub=plabel, delta_label=plabel)
-    with cs[5]: card("90-day forecast", money(fc_total), delta=_pct(fc_total, ly90) if ly90 else None, delta_label="vs same qtr last yr")
+    with cs[5]: card("90-day forecast", money(fc_total), delta=_pct(fc_total, ly90) if ly90 else None, delta_label="vs last year")
     st.write("")
 
     # ---------------------------------------------------------------- trend + mix
@@ -94,7 +93,7 @@ def render():
     ts["margin_pct"] = ts["margin"] / ts["revenue"] * 100
     a, b = st.columns([2.1, 1])
     with a:
-        overlay = st.checkbox("Overlay 90-day forecast (from the Demand Forecasting model)", value=True, key=f"{k}_ov")
+        overlay = st.checkbox("Show 90-day forecast", value=True, key=f"{k}_ov")
         fig = go.Figure()
         fig.add_trace(go.Bar(x=ts.index, y=ts["revenue"], name="Revenue", marker_color="rgba(47,111,222,0.85)",
                              hovertemplate="%{x|%b %Y}<br>Revenue $%{y:,.0f}<extra></extra>"))
@@ -113,8 +112,8 @@ def render():
         if overlay and not shown_fc:
             st.caption("Forecast appears when the period ends at the latest month so it connects to actuals.")
         elif shown_fc:
-            st.caption("Forecast revenue = forecast visits for the selected locations × recent revenue per visit for the selected service lines. "
-                       "Shaded band is the 80% range of summed daily bounds (conservative).")
+            st.caption("Forecast revenue uses forecast visits for the selected locations and recent revenue per visit. "
+                       "The shaded band is the 80% range.")
     with b:
         mix = cur.groupby("service_line")["revenue"].sum().reindex(SERVICE_LINES).dropna()
         fig = go.Figure(go.Pie(labels=mix.index, values=mix.values, hole=0.6, marker=dict(colors=PALETTE),
@@ -160,14 +159,14 @@ def render():
         fig = go.Figure(go.Heatmap(z=piv.values, x=list(piv.columns), y=list(piv.index), colorscale="RdYlGn", zmid=piv.stack().mean() if piv.size else 0,
                                    text=piv.round(1).values, texttemplate="%{text}%", colorbar=dict(title="Margin %")))
         fig.update_yaxes(autorange="reversed")
-        fig.update_layout(title="Margin % - location × service line")
+        fig.update_layout(title="Margin % by location and service line")
         st.plotly_chart(style(fig, 320, legend_bottom=False), width="stretch")
 
     best_l, worst_l = L["margin_pct"].idxmax(), L["margin_pct"].idxmin()
     chg = f"Revenue is <b>{_pct(A['revenue'], B['revenue']):+.1f}%</b> {plabel}, " if B else ""
-    insight(f"{chg}with margin at <b>{A['margin_pct']:.1f}%</b>. <b>{best_l}</b> leads on margin ({L.loc[best_l, 'margin_pct']:.1f}%) while "
-            f"<b>{worst_l}</b> trails ({L.loc[worst_l, 'margin_pct']:.1f}%) - the heatmap shows which service line to fix first. "
-            f"The model expects <b>{money(fc_total)}</b> of revenue over the next 90 days for this selection.")
+    insight(f"{chg}margin is <b>{A['margin_pct']:.1f}%</b>. <b>{best_l}</b> leads ({L.loc[best_l, 'margin_pct']:.1f}%) and "
+            f"<b>{worst_l}</b> trails ({L.loc[worst_l, 'margin_pct']:.1f}%). "
+            f"Forecast revenue for the next 90 days: <b>{money(fc_total)}</b>.")
 
     # ---------------------------------------------------------------- drill-down
     st.markdown("### Drill-down")
@@ -197,6 +196,5 @@ def render():
     st.dataframe(sty, width="stretch", hide_index=True, height=min(420, 38 + 35 * len(T)))
     st.download_button("Download this table (CSV)", T.to_csv(index=False).encode(), "kpi_drilldown.csv", "text/csv", key=f"{k}_dl")
     with st.expander("About this dashboard"):
-        st.write("Synthetic monthly revenue, visits and costs for a 4-location practice across 4 service lines (Dec 2023 - Nov 2026). "
-                 "Visits roll up from the same daily volume used by the Demand Forecasting demo, so the forecast overlay is consistent. "
-                 "In a real engagement the data would flow from your EHR / billing / ERP system into a refreshed dashboard.")
+        st.write("Synthetic monthly revenue, visits, and costs for a 4-location practice across 4 service lines (Dec 2023–Nov 2026). "
+                 "Visits roll up from the same daily volume used by Demand Forecasting, so the overlay stays consistent.")

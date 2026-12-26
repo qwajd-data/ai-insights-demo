@@ -11,7 +11,7 @@ from .theme import AMBER, BLUE, GREEN, GREY, NAVY, PALETTE, RED, TEAL, card, her
 
 NOSHOW = dict(
     key="noshow", title="Clinic No-Show Prediction",
-    subtitle="Predict which appointments will be missed, so staff can call, text or backfill the right slots.",
+    subtitle="Rank tomorrow's appointments by no-show risk so staff can call or backfill the right slots.",
     dataset="noshow_appointments", target="no_show", drop=["appointment_id"],
     event="no-show", neg="showed up", unit="appointment", default_thr=0.30,
     impact=dict(volume=1200, value=165.0, cost=12.0, success=0.35,
@@ -19,14 +19,13 @@ NOSHOW = dict(
                 cost_label="Cost per outreach call (staff time, $)", succ_label="% of flagged no-shows recovered by outreach",
                 prevented="No-shows prevented / month", action="Patients contacted / month"),
     binary_labels={"sms_reminder": {0: "No", 1: "Yes"}},
-    insight_text=("Missed appointments are lost revenue and idle clinician time. The model ranks tomorrow's schedule by risk, "
-                  "so your front desk spends calls where they matter most (and can double-book only the riskiest slots)."),
+    insight_text=("The model ranks tomorrow's schedule by risk so outreach goes to the appointments most likely to be missed."),
     flag_text="High risk of missing this appointment - phone call + double-booking candidate.",
     ok_text="Low risk - standard SMS reminder is enough.",
 )
 MAINT = dict(
     key="maint", title="Equipment Failure / Predictive Maintenance",
-    subtitle="Flag pumps and compressors likely to fail in the next 7 days, so crews service them before an outage.",
+    subtitle="Flag pumps and compressors likely to fail in the next 7 days.",
     dataset="equipment_readings", target="failure_within_7d", drop=["reading_id", "asset_id", "timestamp"],
     event="failure", neg="no failure", unit="sensor reading", default_thr=0.25,
     impact=dict(volume=400, value=22000.0, cost=1500.0, success=0.70,
@@ -34,13 +33,12 @@ MAINT = dict(
                 cost_label="Cost per planned inspection ($)", succ_label="% of flagged failures averted by inspection",
                 prevented="Failures averted / month", action="Inspections dispatched / month"),
     binary_labels={},
-    insight_text=("An unplanned pump or compressor failure means emergency crews, rental equipment and lost production. "
-                  "Scoring live sensor readings turns scheduled-by-calendar maintenance into scheduled-by-risk."),
+    insight_text=("Scoring live sensor readings lets crews inspect the assets most likely to fail, instead of following the calendar alone."),
     flag_text="Elevated failure risk - schedule an inspection within 72 hours.",
     ok_text="Normal operating profile - keep on routine schedule.",
 )
 CUSTOM = dict(
-    key="custom", title="Your Data: Upload a CSV",
+    key="custom", title="Upload a CSV",
     subtitle="Pick a yes/no column to predict. Numeric and text columns are handled automatically.",
     dataset=None, target=None, drop=[], event="positive outcome", neg="negative", unit="row", default_thr=0.30,
     impact=dict(volume=1000, value=250.0, cost=5.0, success=0.30,
@@ -48,7 +46,7 @@ CUSTOM = dict(
                 cost_label="Cost per action ($)", succ_label="% of flagged cases successfully prevented",
                 prevented="Outcomes prevented / month", action="Cases acted on / month"),
     binary_labels={},
-    insight_text="The same pipeline you see on the demo data runs on your file: it compares three models on a held-out test set and tells you which columns drive the outcome.",
+    insight_text="The same pipeline as the sample demos runs on your file: three models on a held-out test set, plus the columns that drive the outcome.",
     flag_text="Above your risk threshold - candidate for action.", ok_text="Below threshold.",
 )
 
@@ -108,8 +106,8 @@ def render_classification(cfg: dict, X: pd.DataFrame, y: np.ndarray, raw: pd.Dat
     st.write("")
     s1, s2 = st.columns([1, 1])
     with s1:
-        thr = st.slider("Decision threshold - flag a case when risk score is at least", 0.05, 0.95, float(cfg["default_thr"]), 0.01,
-                        key=f"{k}_thr", help="Lower = catch more events but contact more people. Higher = fewer, more certain flags.")
+        thr = st.slider("Flag a case when risk is at least", 0.05, 0.95, float(cfg["default_thr"]), 0.01,
+                        key=f"{k}_thr", help="Lower catches more events and flags more cases. Higher flags fewer, more certain cases.")
     with s2:
         names = clf.MODEL_NAMES
         model_name = st.radio("Model to inspect", names, index=names.index(res.best), horizontal=True, key=f"{k}_model")
@@ -121,12 +119,12 @@ def render_classification(cfg: dict, X: pd.DataFrame, y: np.ndarray, raw: pd.Dat
     # ---------------------------------------------------------------- 1
     with tabs[0]:
         mt = clf.metrics_table(res, thr)
-        st.markdown(f"**Side-by-side results on held-out test data** (precision / recall / F1 at threshold {thr:.2f}; AUC is threshold-free)")
+        st.markdown(f"**Held-out test results** at threshold {thr:.2f}")
         sty = (mt.style.format({"AUC": "{:.3f}", "Precision": "{:.1%}", "Recall": "{:.1%}", "F1": "{:.3f}"})
                .highlight_max(subset=["AUC", "F1"], color="#D7F0EC").hide(axis="index"))
         st.dataframe(sty, width="stretch", hide_index=True)
-        st.caption("AUC = how well the model ranks risky cases above safe ones (0.5 = coin flip, 1.0 = perfect). "
-                   "Precision = of the cases flagged, how many were real. Recall = of the real events, how many we caught.")
+        st.caption("AUC ranks risky cases above safe ones (0.5 is chance, 1.0 is perfect). "
+                   "Precision is the share of flags that were real. Recall is the share of real events that were caught.")
         a, b = st.columns([1.1, 1])
         with a:
             fig = go.Figure()
@@ -149,28 +147,26 @@ def render_classification(cfg: dict, X: pd.DataFrame, y: np.ndarray, raw: pd.Dat
                                        font=dict(size=24, color="white" if z[i][j] > max(map(max, z)) * 0.5 else NAVY))
             fig.update_yaxes(autorange="reversed")
             fig.update_xaxes(tickangle=0, tickfont=dict(size=11))
-            fig.update_layout(title=f"Confusion matrix - {model_name} @ {thr:.2f}")
+            fig.update_layout(title=f"Confusion matrix · {model_name} at {thr:.2f}")
             st.plotly_chart(style(fig, 400, legend_bottom=False), width="stretch")
-        insight(f"At a threshold of {thr:.2f}, {model_name} catches <b>{tp / max(tp + fn, 1):.0%}</b> of real {ev}s and is right "
-                f"<b>{tp / max(tp + fp, 1):.0%}</b> of the time it raises a flag. Slide the threshold to trade coverage against effort.")
+        insight(f"At {thr:.2f}, {model_name} catches <b>{tp / max(tp + fn, 1):.0%}</b> of real {ev}s and is right "
+                f"<b>{tp / max(tp + fp, 1):.0%}</b> of the time it raises a flag.")
 
     # ---------------------------------------------------------------- 2
     imp = _importance(res, model_name, f"{k}-{len(X)}-{X.shape[1]}-{float(y.sum())}")
     with tabs[1]:
         fig = go.Figure(go.Bar(x=imp["importance"], y=[nice(f) for f in imp["feature"]], orientation="h",
                                error_x=dict(type="data", array=imp["std"], color="#9AA7BA"), marker_color=TEAL))
-        fig.update_layout(title=f"Feature importance (permutation, drop in AUC when shuffled) - {model_name}",
-                          xaxis_title="Importance (AUC lost when this column is scrambled)")
+        fig.update_layout(title=f"Feature importance · {model_name}",
+                          xaxis_title="AUC lost when this column is shuffled")
         st.plotly_chart(style(fig, max(320, 34 * len(imp) + 90), legend_bottom=False), width="stretch")
         top = [nice(f).lower() for f in imp["feature"].iloc[::-1][:3]]
-        insight(f"The strongest signals are <b>{', '.join(top)}</b>. These are the levers worth acting on, and the "
-                "inputs worth collecting accurately. Features near zero can usually be dropped from your intake forms.")
-        st.caption("Permutation importance is model-agnostic and computed on the held-out test set. "
-                   "(SHAP is intentionally not used so the app deploys cleanly on free hosting.)")
+        insight(f"The strongest signals are <b>{', '.join(top)}</b>. Features near zero add little and can usually be dropped.")
+        st.caption("Permutation importance is computed on the held-out test set.")
 
     # ---------------------------------------------------------------- 3
     with tabs[2]:
-        st.markdown("**Set the inputs, get a live risk score.** Change any value and the score updates instantly.")
+        st.markdown("**Score a hypothetical case**")
         shown = list(imp["feature"].iloc[::-1][:12])
         shown = [c for c in X.columns if c in shown]
         left, right = st.columns([1.5, 1])
@@ -202,12 +198,12 @@ def render_classification(cfg: dict, X: pd.DataFrame, y: np.ndarray, raw: pd.Dat
                 st.error(f"**FLAG** - {cfg['flag_text']}")
             else:
                 st.success(f"**OK** - {cfg['ok_text']}")
-            st.caption(f"Dataset average risk: {base:.1%}. Navy line = your decision threshold ({thr:.0%}).")
+            st.caption(f"Dataset average: {base:.1%}. The line on the gauge is the decision threshold ({thr:.0%}).")
 
     # ---------------------------------------------------------------- 4
     with tabs[3]:
         im = cfg["impact"]
-        st.markdown("**Business-impact calculator** - edit the assumptions to match the client; every number below recalculates.")
+        st.markdown("**Impact calculator**")
         a1, a2, a3, a4 = st.columns(4)
         with a1: vol = st.number_input(im["vol_label"], 10, 1_000_000, im["volume"], step=50, key=f"{k}_vol")
         with a2: val = st.number_input(im["value_label"], 1.0, 10_000_000.0, float(im["value"]), step=10.0, key=f"{k}_val")
@@ -217,8 +213,8 @@ def render_classification(cfg: dict, X: pd.DataFrame, y: np.ndarray, raw: pd.Dat
         bi = clf.business_impact(conf, vol, val, cst, suc)
         st.write("")
         st.markdown(
-            f'<div class="ml-impact"><div class="lbl" style="font-size:12px;color:#6B7A90;font-weight:600;letter-spacing:.07em">NET MONTHLY IMPACT ({model_name.upper()} @ {thr:.2f})</div>'
-            f'<div class="big">{money(bi["net"])} <span style="font-size:16px;color:#6B7A90;font-weight:500">/ month &nbsp;·&nbsp; {money(bi["net"] * 12)} / year</span></div>'
+            f'<div class="ml-impact"><div class="lbl">Net monthly impact · {model_name} at {thr:.2f}</div>'
+            f'<div class="big">{money(bi["net"])} <span style="font-size:0.95rem;color:#4B5563;font-weight:500">/ month · {money(bi["net"] * 12)} / year</span></div>'
             f'<div style="font-size:14px;color:#34425A">{bi["prevented"]:,.0f} {cfg["event"]}s prevented × {money(val, 2 if val < 1000 else 0)} = '
             f'<b>{money(bi["gross"])}</b> recovered, minus <b>{money(bi["cost"])}</b> in outreach/inspection cost '
             f'({bi["flagged"]:,.0f} cases acted on × {money(cst, 2 if cst < 1000 else 0)}).</div></div>', unsafe_allow_html=True)
@@ -234,13 +230,12 @@ def render_classification(cfg: dict, X: pd.DataFrame, y: np.ndarray, raw: pd.Dat
             increasing=dict(marker_color=TEAL), decreasing=dict(marker_color=RED), totals=dict(marker_color=BLUE)))
         fig.update_layout(title="Monthly impact bridge", showlegend=False)
         st.plotly_chart(style(fig, 330, legend_bottom=False), width="stretch")
-        st.caption("Assumptions are illustrative defaults, not client data. Confusion-matrix rates come from the held-out test set "
-                   "and are scaled to your monthly volume. Results will differ with real data; a pilot measures the true lift.")
+        st.caption("Assumptions are illustrative defaults. Rates come from the held-out test set and are scaled to monthly volume.")
 
     # ---------------------------------------------------------------- 5
     with tabs[4]:
         shown_df = raw if raw is not None else X.assign(**{"target": y})
-        st.markdown(f"**Dataset preview** ({len(shown_df):,} rows). Synthetic - fabricated for this demo." if cfg["dataset"] else "**Your file (cleaned preview)**")
+        st.markdown(f"**Dataset preview** ({len(shown_df):,} rows, synthetic)" if cfg["dataset"] else "**Your file**")
         st.dataframe(shown_df.head(200), width="stretch", hide_index=True)
         st.download_button("Download full dataset (CSV)", shown_df.to_csv(index=False).encode(), f"{k}_data.csv", "text/csv", key=f"{k}_dl")
 
@@ -256,13 +251,12 @@ def render_upload():
     cfg = CUSTOM
     k = cfg["key"]
     hero(cfg["title"], cfg["subtitle"])
-    up = st.file_uploader("Upload a CSV file (up to ~200 MB; first 30,000 rows used)", type=["csv"], key=f"{k}_file")
+    up = st.file_uploader("CSV file", type=["csv"], key=f"{k}_file", help="First 30,000 rows are used. The file stays in memory.")
     sample = datagen.load("noshow_appointments").drop(columns=["appointment_id"])
-    st.download_button("Or download a sample CSV to try the flow", sample.to_csv(index=False).encode(), "sample_noshow.csv", "text/csv", key=f"{k}_sample")
-    use_sample = st.checkbox("Use the sample file right now", value=False, key=f"{k}_use_sample")
+    st.download_button("Download a sample CSV", sample.to_csv(index=False).encode(), "sample_noshow.csv", "text/csv", key=f"{k}_sample")
+    use_sample = st.checkbox("Use the sample file", value=False, key=f"{k}_use_sample")
     if up is None and not use_sample:
-        insight("Upload any table where one column is a yes/no outcome - churn, late payment, no-show, claim denied, equipment fault. "
-                "You get a three-model comparison, ROC curves, drivers and a what-if scorer in seconds. Your file is processed in memory only.")
+        insight("Upload a table with one yes/no outcome column. The page compares three models, shows drivers, and scores a what-if case.")
         return
     try:
         df = sample if up is None else pd.read_csv(up)
@@ -279,10 +273,10 @@ def render_upload():
     default_t = "no_show" if "no_show" in cands else cands[-1]
     c1, c2 = st.columns(2)
     with c1:
-        target = st.selectbox("Target column (what to predict)", cands, index=cands.index(default_t), key=f"{k}_target")
+        target = st.selectbox("Target column", cands, index=cands.index(default_t), key=f"{k}_target")
     levels = sorted(df[target].dropna().unique(), key=str)
     with c2:
-        pos = st.selectbox("Which value counts as the event (positive class)?", levels, index=len(levels) - 1, key=f"{k}_pos")
+        pos = st.selectbox("Positive class", levels, index=len(levels) - 1, key=f"{k}_pos")
     feats = st.multiselect("Feature columns", [c for c in df.columns if c != target], default=[c for c in df.columns if c != target], key=f"{k}_feats")
     if not feats:
         st.warning("Select at least one feature column.")

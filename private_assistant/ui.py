@@ -14,11 +14,12 @@ from urllib.parse import urlparse
 import pandas as pd
 import streamlit as st
 
+from lucidpath.styles import inject, page_header
+
 from . import core
 from .packs import PACKS, pack_files, SAMPLE_DIR
 
 BRAND = "Lucid Path Advisory"
-TAGLINE = "AI & Data Advisory, Houston"
 LOCAL_MODE = "Local / offline (default)"
 BYO_MODE = "Bring your own key (optional)"
 ALLOW_PRIVATE = os.environ.get("PA_ALLOW_PRIVATE_ENDPOINTS", "") == "1"
@@ -26,16 +27,12 @@ DEFAULT_IDLE_MIN = 15
 
 CSS = """
 <style>
-.pa-brand{font-size:2rem !important;font-weight:750 !important;letter-spacing:-0.02em;margin:0 0 2px 0;line-height:1.2 !important;color:#0F6E6E}
-.pa-brand span{color:#0F6E6E}
-.pa-sub{color:#5b6472;margin:.15rem 0 .8rem 0;font-size:1.02rem !important}
-.pa-chipbar{font-size:.85rem;color:#5b6472;margin:.4rem 0 .15rem 0}
-.pa-badge{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.78rem;font-weight:600;margin-right:6px}
+.pa-chipbar{font-size:.85rem;color:#4B5563;margin:.4rem 0 .15rem 0}
+.pa-badge{display:inline-block;padding:2px 8px;border-radius:6px;font-size:.78rem;font-weight:600;margin-right:6px}
 .pa-green{background:#e3f6ee;color:#0b6b46}
 .pa-amber{background:#fff1dc;color:#9a5b00}
 .pa-grey{background:#eef0f3;color:#4a5260}
-.pa-card{font-size:.86rem;line-height:1.35;color:#3b4350}
-.pa-card b{display:block;font-size:.92rem;color:#14213D;margin-bottom:2px}
+.pa-status{color:#4B5563;font-size:.88rem;margin:0 0 .85rem 0}
 div[data-testid="stSidebar"] .stButton button{width:100%}
 </style>
 """
@@ -127,78 +124,72 @@ def _sidebar(embedder):
     ss = st.session_state
     idx: core.SessionIndex = ss.pa_index
     with st.sidebar:
-        st.markdown(f"### 🔒 {BRAND}")
-        st.caption(f"{TAGLINE} · Private AI Assistant demo")
-
-        st.markdown("**1 · Choose documents**")
+        st.markdown("**Documents**")
         keys = list(PACKS.keys())
         st.selectbox(
-            "Sample document pack (fictional)",
+            "Sample document pack",
             ["none"] + keys,
-            format_func=lambda k: "Choose a sample pack…" if k == "none" else f"{PACKS[k]['icon']} {PACKS[k]['label']}",
+            format_func=lambda k: "Choose a sample pack…" if k == "none" else PACKS[k]["label"],
             key="pa_pack_sel",
-            label_visibility="collapsed",
         )
         st.file_uploader(
-            "Upload your own (PDF, DOCX, TXT, MD, CSV)",
+            "Upload files",
             type=["pdf", "docx", "txt", "md", "csv"],
             accept_multiple_files=True,
             key=f"pa_uploader_{ss.pa_nonce}",
-            help=f"Processed in memory only. Up to {core.MAX_FILES} files, {core.MAX_FILE_MB} MB each. "
-                 "Please do not upload real confidential data to this public demo.",
+            help=f"PDF, DOCX, TXT, MD, or CSV. Processed in memory only. Up to {core.MAX_FILES} files, {core.MAX_FILE_MB} MB each. "
+                 "Do not upload confidential data to this public demo.",
         )
-        st.caption("Demo tip: use the sample packs, they are fictional. Don't upload real confidential files to a public demo.")
 
         if idx.files:
-            with st.expander(f"📄 Loaded ({len(idx.files)} file{'s' if len(idx.files) != 1 else ''} · {len(idx.chunks)} passages)", expanded=False):
+            with st.expander(f"Loaded ({len(idx.files)} file{'s' if len(idx.files) != 1 else ''} · {len(idx.chunks)} passages)", expanded=False):
                 for n, m in idx.files.items():
-                    st.caption(f"• {n} ({m['chunks']} passages)")
+                    st.caption(f"{n} ({m['chunks']} passages)")
         for note in ss.pa_upload_notes:
-            st.warning(note, icon="⚠️")
+            st.warning(note)
 
-        with st.expander("⬇️ Download the sample files"):
+        with st.expander("Download sample files"):
             for k, p in PACKS.items():
                 for n in p["files"]:
                     f = SAMPLE_DIR / n
                     if f.exists():
-                        st.download_button(f"{p['icon']} {n}", f.read_bytes(), file_name=n, key=f"pa_dl_{n}", width="stretch")
+                        st.download_button(n, f.read_bytes(), file_name=n, key=f"pa_dl_{n}", width="stretch")
 
         st.divider()
-        st.markdown("**2 · How should it answer?**")
+        st.markdown("**Answer mode**")
         st.radio("Answer mode", [LOCAL_MODE, BYO_MODE], key="pa_mode", label_visibility="collapsed")
         if ss.pa_mode == LOCAL_MODE:
-            st.success("Nothing leaves this session. Answers are quoted from your passages (no AI model, no API key).", icon="🟢")
+            st.caption("Answers are quoted from your documents. Nothing is sent to an API.")
         else:
-            st.text_input("Base URL (OpenAI-compatible)", key="pa_base_url", placeholder="https://api.openai.com/v1",
-                          help="Works with OpenAI, Azure OpenAI, or a self-hosted endpoint (vLLM, Ollama, etc.).")
+            st.text_input("Base URL", key="pa_base_url", placeholder="https://api.openai.com/v1",
+                          help="OpenAI-compatible endpoint: OpenAI, Azure OpenAI, or a self-hosted server.")
             st.text_input("API key", key="pa_api_key", type="password", help="Held in this session's memory only. Never stored or logged.")
-            st.text_input("Model / deployment name", key="pa_model", placeholder="gpt-4o-mini")
+            st.text_input("Model", key="pa_model", placeholder="gpt-4o-mini")
             with st.expander("Azure / advanced"):
                 st.selectbox("Auth header", ["Bearer", "api-key (Azure)"], key="pa_auth_style")
                 st.text_input("api-version (Azure only)", key="pa_api_version", placeholder="2024-06-01")
             st.warning(
-                "**What gets sent:** your question plus the top matching passages (about "
-                f"{ss.pa_topk} short excerpts), nothing else. Your full documents never leave. "
-                "Only the endpoint you enter receives it.", icon="🟠")
+                "Your question plus the top matching passages (about "
+                f"{ss.pa_topk} excerpts) go to the endpoint you enter. Full documents stay here.")
 
         st.divider()
-        st.markdown("**3 · Privacy controls**")
-        st.toggle("Redact PII before anything goes to an LLM", key="pa_redact",
+        st.markdown("**Privacy**")
+        st.toggle("Redact PII before sending to an LLM", key="pa_redact",
                   help="Emails, phone numbers, SSNs, card numbers, dates of birth and account IDs become placeholders like [EMAIL_1] "
                        "before sending, and are restored only on your screen.")
         if core.presidio_available():
-            st.caption("Presidio detected: names and places are also masked.")
+            st.caption("Presidio is installed: names and places are also masked.")
         else:
-            st.caption("Rules-based redaction active (optional Presidio add-on not installed).")
+            st.caption("Rules-based redaction is active.")
         st.slider("Passages to retrieve", 2, 8, key="pa_topk")
         st.slider("Auto-wipe after idle (minutes)", 5, 60, key="pa_idle_min", step=5)
         if embedder is not None:
-            st.toggle("Semantic search (local MiniLM model)", key="pa_engine_semantic",
-                      help="Off = keyword-only (TF-IDF). Both run entirely inside this server process.")
+            st.toggle("Semantic search", key="pa_engine_semantic",
+                      help="Uses a local MiniLM model. Off uses keyword search only. Both run on this server.")
         else:
-            st.caption("Semantic model unavailable here; using keyword search (TF-IDF).")
+            st.caption("Semantic model unavailable; using keyword search.")
 
-        st.button("🧹 Wipe my data now", type="primary", key="pa_wipe_btn", on_click=_wipe, width="stretch",
+        st.button("Wipe my data now", type="primary", key="pa_wipe_btn", on_click=_wipe, width="stretch",
                   help="Clears documents, index, chat, audit log and any API key from this session.")
         _idle_watch()
 
@@ -211,7 +202,7 @@ def _idle_watch():
     if left <= 0 and has_data:
         _request_wipe("Session was idle, so everything was wiped automatically.")
         st.rerun()
-    st.caption(f"⏱ Auto-wipe in about {max(1, int(left // 60) + 1)} min of inactivity")
+    st.caption(f"Auto-wipe in about {max(1, int(left // 60) + 1)} min of inactivity")
 
 
 # ----------------------------------------------------------------------------------
@@ -336,7 +327,7 @@ def _render_message(m: dict, i: int):
             st.markdown(f"<span class='pa-badge pa-{color}'>{label}</span>", unsafe_allow_html=True)
         st.markdown(m["content"])
         if m.get("sources"):
-            with st.expander(f"📎 Sources ({len(m['sources'])} passages)"):
+            with st.expander(f"Sources ({len(m['sources'])} passages)"):
                 for s in m["sources"]:
                     st.markdown(f"**[{s['n']}] {s['file']}** · {s['locator']} · relevance {s['score']:.2f}")
                     st.markdown("\n".join("> " + ln for ln in s["text"].splitlines()))
@@ -347,38 +338,46 @@ def _render_message(m: dict, i: int):
 # ----------------------------------------------------------------------------------
 
 
-def _sandbox_panel():
+def _status_line():
     ss = st.session_state
     idx: core.SessionIndex = ss.pa_index
     byo = ss.pa_mode == BYO_MODE
-    with st.container(border=True):
-        st.markdown("#### 🔒 Data stays in your sandbox")
-        c = st.columns(4)
-        cards = [
-            ("Stored where?", "In this session's memory only. Nothing is written to disk or a database."),
-            ("Shared?", f"No. Session <code>{ss.pa_session_id}</code> has its own private index. Other visitors can't see it."),
-            ("Leaves the sandbox?",
-             "Only your question + top passages go to the endpoint you entered, after PII redaction." if byo
-             else "<b style='display:inline;color:#0b6b46'>Never.</b> Local mode makes zero outbound calls."),
-            ("How is it erased?", f"“Wipe my data”, auto-wipe after {ss.pa_idle_min} idle min, or when you close the tab."),
-        ]
-        for col, (t, body) in zip(c, cards):
-            col.markdown(f"<div class='pa-card'><b>{t}</b>{body}</div>", unsafe_allow_html=True)
-        if byo:
-            st.markdown("<span class='pa-badge pa-amber'>Bring-your-own-key mode: outbound calls enabled</span>"
-                        f"<span class='pa-badge pa-{'green' if ss.pa_redact else 'amber'}'>PII redaction {'ON' if ss.pa_redact else 'OFF'}</span>",
-                        unsafe_allow_html=True)
-        else:
-            st.markdown("<span class='pa-badge pa-green'>Local mode: offline</span>"
-                        f"<span class='pa-badge pa-grey'>{len(idx.files)} file(s) · {len(idx.chunks)} passages in RAM</span>"
-                        f"<span class='pa-badge pa-grey'>Search: {idx.engine}</span>", unsafe_allow_html=True)
+    if byo:
+        redact = "redaction on" if ss.pa_redact else "redaction off"
+        st.markdown(
+            f"<p class='pa-status'><span class='pa-badge pa-amber'>Bring-your-own-key</span>"
+            f"<span class='pa-badge pa-{'green' if ss.pa_redact else 'amber'}'>{redact}</span>"
+            f" {len(idx.files)} file(s) · {len(idx.chunks)} passages in this session</p>",
+            unsafe_allow_html=True,
+        )
+    else:
+        st.markdown(
+            f"<p class='pa-status'><span class='pa-badge pa-green'>Local mode</span>"
+            f" {len(idx.files)} file(s) · {len(idx.chunks)} passages · search: {idx.engine}</p>",
+            unsafe_allow_html=True,
+        )
+
+
+def _sandbox_details():
+    ss = st.session_state
+    byo = ss.pa_mode == BYO_MODE
+    st.markdown("**Where data lives**")
+    st.write("Documents stay in this session's memory. Nothing is written to disk or a database.")
+    st.write(f"Session `{ss.pa_session_id}` has its own index. Other visitors cannot see it.")
+    if byo:
+        st.write("Only your question and the top passages go to the endpoint you entered, after PII redaction.")
+    else:
+        st.write("Local mode makes no outbound calls.")
+    st.write(f"Data is erased by Wipe my data, after {ss.pa_idle_min} idle minutes, or when you close the tab.")
 
 
 def _audit_tab():
     ss = st.session_state
     idx: core.SessionIndex = ss.pa_index
-    st.markdown("##### Audit log for this session")
-    st.caption("Every question, what was retrieved, whether redaction ran, and whether anything left the sandbox. It lives only in this session and disappears when you wipe or leave.")
+    _sandbox_details()
+    st.divider()
+    st.markdown("**Audit log**")
+    st.caption("Each question, what was retrieved, whether redaction ran, and whether anything left this session.")
     audit = ss.pa_audit
     a, b, c, d = st.columns(4)
     a.metric("Questions asked", len(audit))
@@ -388,32 +387,28 @@ def _audit_tab():
     if audit:
         df = pd.DataFrame(audit)
         st.dataframe(df, width="stretch", hide_index=True)
-        st.download_button("Download audit log (CSV)", df.to_csv(index=False).encode(), "audit_log.csv", "text/csv", key="pa_dl_audit")
+        st.download_button("Download audit log", df.to_csv(index=False).encode(), "audit_log.csv", "text/csv", key="pa_dl_audit")
     else:
-        st.info("No questions yet. Ask something in the Chat tab and the entry will show up here.")
+        st.caption("No questions yet.")
     st.divider()
-    st.markdown("##### Try the PII redaction")
+    st.markdown("**PII redaction preview**")
     sample = ("Patient Jane Q. Sample, DOB: 04/12/1985, SSN 123-45-6789, cell (713) 555-0142, "
               "email jane.sample@example.com, member ID GPH-554-210-77.")
-    txt = st.text_area("Type or paste text; this is exactly what would be masked before reaching an LLM.", sample, height=90, key="pa_redact_test")
+    txt = st.text_area("Text to mask", sample, height=90, key="pa_redact_test")
     out, counts = core.redact_preview(txt)
     st.code(out, language=None)
     st.caption("Masked: " + (", ".join(f"{v} × {k}" for k, v in counts.items()) if counts else "nothing found") +
-               ". Placeholders are swapped back only on your own screen after the model replies.")
-    st.divider()
-    st.button("🧹 Wipe my data now", key="pa_wipe_btn2", on_click=_wipe, type="primary")
+               ". Placeholders are restored only on your screen after the model replies.")
+    st.button("Wipe my data now", key="pa_wipe_btn2", on_click=_wipe, type="primary")
 
 
 def _how_tab():
     st.markdown("""
-##### How this demo works
-1. **Ingest:** your files are read in memory, split into passages that keep their file name, page and section heading.
-2. **Index:** passages are indexed with a local keyword model (TF-IDF) and a small local embedding model (MiniLM, runs on CPU). No data is sent to an embedding service.
-3. **Retrieve:** your question finds the best passages. If none are relevant enough, the assistant says so instead of guessing.
-4. **Answer:** in **local mode** the answer is quoted from your passages, each line with its source. In **bring-your-own-key mode** only the redacted question and top passages are sent to the model endpoint you choose.
-5. **Audit & erase:** everything is logged for you to inspect, and wiped on demand, on idle, or when you leave.
-
-**In production** this runs inside *your* cloud account: private network, your own model endpoint, encryption, and role-based access. See `SECURITY.md` for plain-language details.
+1. **Ingest.** Files are read in memory and split into passages that keep the file name, page, and section heading.
+2. **Index.** Passages are indexed with a local keyword model and a small local embedding model. Nothing is sent to an embedding service.
+3. **Retrieve.** The question finds the best passages. If none are relevant enough, the assistant says so instead of guessing.
+4. **Answer.** In local mode the answer is quoted from your passages, with sources. In bring-your-own-key mode only the redacted question and top passages go to the endpoint you choose.
+5. **Audit and erase.** Each question is logged for this session and wiped on demand, on idle, or when you leave.
 """)
     st.graphviz_chart("""
 digraph G { rankdir=LR; bgcolor="transparent"; node [shape=box, style="rounded,filled", fillcolor="#E6F2F2", color="#0F6E6E", fontname="Helvetica"];
@@ -431,6 +426,7 @@ digraph G { rankdir=LR; bgcolor="transparent"; node [shape=box, style="rounded,f
 
 def render(brand: str = BRAND):
     ss = st.session_state
+    inject()
     st.markdown(CSS, unsafe_allow_html=True)
 
     # pending wipe requests (idle watcher) and idle timeout checks happen before any widget is created
@@ -450,22 +446,13 @@ def render(brand: str = BRAND):
     idx: core.SessionIndex = ss.pa_index
 
     if ss.pa_wipe_note:
-        st.toast(ss.pa_wipe_note, icon="🧹")
+        st.toast(ss.pa_wipe_note)
         ss.pa_wipe_note = ""
 
-    left, right = st.columns([3, 2], vertical_alignment="bottom")
-    with left:
-        import html as _html
+    page_header("Private AI Assistant", "Ask questions about your documents. Answers cite the source passages.")
+    _status_line()
 
-        name = _html.escape(brand)
-        if brand.startswith("[") and "]" in brand:
-            head, tail = name.split("]", 1)
-            name = f"<span>{head}]</span>{tail}"
-        st.markdown(f"<div class='pa-brand'>{name}</div><div class='pa-sub'><b>{_html.escape(TAGLINE)}</b> · Private AI Assistant: ask questions about your own documents, with sources, without your data leaving the sandbox.</div>",
-                    unsafe_allow_html=True)
-    _sandbox_panel()
-
-    tab_chat, tab_audit, tab_how = st.tabs(["💬 Chat", "🛡️ Sandbox & audit log", "ℹ️ How it works"])
+    tab_chat, tab_audit, tab_how = st.tabs(["Chat", "Sandbox and audit log", "How it works"])
 
     prompt = st.chat_input("Ask a question about your documents…")
     question = prompt or ss.pa_pending
@@ -473,16 +460,16 @@ def render(brand: str = BRAND):
 
     with tab_chat:
         if not idx.chunks and not ss.pa_messages:
-            st.info("👋 **Start here:** pick a sample document pack, or upload your own files in the sidebar.")
+            st.info("Pick a sample document pack, or upload files in the sidebar.")
             cols = st.columns(len(PACKS))
             for col, (k, p) in zip(cols, PACKS.items()):
-                col.button(f"{p['icon']} Load: {p['short']}", key=f"pa_quick_{k}", on_click=_quick_load, args=(k,), width="stretch")
+                col.button(f"Load {p['short']}", key=f"pa_quick_{k}", on_click=_quick_load, args=(k,), width="stretch")
         for i, m in enumerate(ss.pa_messages):
             _render_message(m, i)
 
         starters = PACKS[ss.pa_loaded_pack]["starters"] if ss.pa_loaded_pack in PACKS else []
         if starters:
-            st.markdown("<div class='pa-chipbar'>Suggested questions for this pack</div>", unsafe_allow_html=True)
+            st.markdown("<div class='pa-chipbar'>Suggested questions</div>", unsafe_allow_html=True)
             st.pills("Suggested questions", starters, key="pa_chip", on_change=_chip_clicked, label_visibility="collapsed")
 
         if question:
