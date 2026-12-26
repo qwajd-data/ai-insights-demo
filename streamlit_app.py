@@ -6,7 +6,7 @@ which never sets the page config.
 import streamlit as st
 
 st.set_page_config(page_title="Lucid Path Advisory · AI & Data Advisory, Houston", page_icon="🧭", layout="wide",
-                   initial_sidebar_state="expanded")
+                   initial_sidebar_state="auto")
 
 pages = [
     st.Page("views/home.py", title="Home", icon="🧭", url_path="home", default=True),

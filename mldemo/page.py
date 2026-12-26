@@ -28,11 +28,8 @@ def render(sidebar: bool = True, default: str | None = None):
     names = list(USE_CASES)
     if sidebar:
         with st.sidebar:
-            st.markdown(f"### {theme.BRAND}")
-            st.caption("Predictive machine-learning demos")
-            choice = st.radio("Choose a use case", names, index=names.index(default) if default in names else 0, key="ml_use_case")
-            st.divider()
-            st.caption("100% synthetic data · runs offline · no API keys")
+            choice = st.radio("Use case", names, index=names.index(default) if default in names else 0, key="ml_use_case")
+            st.caption("Synthetic data. Runs offline.")
     else:
         choice = st.selectbox("Use case", names, key="ml_use_case")
     USE_CASES[choice]()
